@@ -1,0 +1,4709 @@
+{
+  "status": "COMPLETE",
+  "mode": "full",
+  "reference": "api.calibration.node.glif.io",
+  "binaries": {
+    "lotus": {
+      "version": "lotus version 1.39.2+calibnet+git.85b3bf7e7",
+      "sha256": "39c8ecb8644af78055a5cc45f0048164710a8c9a217078b2af33dcc992fd137a"
+    },
+    "forest": {
+      "version": "forest-filecoin 0.40.0+git.693c339",
+      "sha256": "8bf561ca036e2d409f977c6ddb9798d729687a196a27e2da864a5033d59b8cda"
+    },
+    "forest-cli": {
+      "sha256": "4a312cdef8d16a327ce5d9fb1d81e5ab90cee7a02e1d20bff4673aba08643511",
+      "version": "forest-filecoin 0.40.0+git.693c339"
+    },
+    "forest-tool": {
+      "sha256": "12a67c6e7f6e5035ae651940eaf8ccb2eab44101999a65e20a74015a020713ab",
+      "version": "forest-filecoin 0.40.0+git.693c339"
+    }
+  },
+  "source_sha256": {
+    "chain.py": "173853ca2ded8b826118fbfe24e673b5efd4384c57deca2c6850c6c180617d6d",
+    "clients.py": "4b8ba4e31b06ebe4bc08d89c40a5cff7894e0bc5c78120e89d07dac6071905bc",
+    "snapshot.py": "744b861a858eb5c3bbd344c1f8629d98e2ce5b1ce08c9d1b15aee9f0f8a7a7ca",
+    "protocol.py": "6759640a46c498bccf8352c6dc25411bdf9fa7c31d93c35460b0d84143153bfb",
+    "origin.py": "3616829356a8f9269b9dcdf6aed1a6465ef85f3c3786cf5a123a63613113ae8e",
+    "filter.py": "98d8a5b6c361c6f29dbdbb7bd923caef2e72057145084845e25d657828a86edf",
+    "collect.py": "a1d8413915db19476e02b345ef024054cb325bdb59ed46304307198ee62a2d1d",
+    "outage.py": "bc227cc1b10798844375936aee63f6de60e9f71c02261c67c1d613fbe944baa5",
+    "producer.py": "da96f1c865a62b07d680ef0c98a9100ac89558344e8287175a1879883ea00c3d",
+    "recovery.py": "8eee03ceb2200d50155c0fcea223ca1cac4361540ef2f885d437e6761a26540e",
+    "pilot.py": "601675c0caa0d6472ced618b14440183f04d90892c01b31325c436921ed80e08",
+    "evidence.py": "7a001049f2915b510438b880b9f71edd3b77c8b0084578d234f713d57425e2b9",
+    "prepare-linux.sh": "c919e03ec834825abf2e48985133d992730e8684d3ab982182c574f10f80a04b",
+    "setup.sh": "f4a94a46485bf75277d3756acf0f237da19145f35f06d3cae300d802e3a6ba91",
+    "baseline.json": "f44c1440643758b27e6918ebde9cd34fb4ac6731c8f946c8371dca5f94017edf",
+    "phase1.diff": "e7bf9c695603b823a2083be492e3aaaa6d552d997a8083c29c7ba6e1ca4bca43",
+    "test_pilot.py": "803fca510337492ef7bf6547102ae4e967d017ba0c1b6b044d3e3d793d1b5c07"
+  },
+  "public_key_sha256": "730a4c2b9163f0886033025943af020a94406cc2d6e5631443d6fbc7e8cf7dc9",
+  "cutoff_at": "2026-12-13T07:22:32.541+00:00",
+  "cutoff_head": 4327339,
+  "outage_verified": true,
+  "frozen_s": 87756.959,
+  "gap_epochs": 3019,
+  "drill": {
+    "at": "2026-12-13T09:44:47.326+00:00",
+    "original": "893221a088f4a421bdbea7e121e9b94b934e5015b98b7dbb9f6364425590017d",
+    "quarantined": "4a46f77ceb3f37cf3cab0cf07794d64c7515d3007be026fdf9da889cd96f7661",
+    "before": "d7e01c3b88b65e94f2024e76a944af0e23aebc91dafd2534f561146d15cd643d",
+    "after": "d7e01c3b88b65e94f2024e76a944af0e23aebc91dafd2534f561146d15cd643d",
+    "reason": "SHA-256 mismatch"
+  },
+  "producer_stopped_at": "2026-12-14T07:46:18.961+00:00",
+  "transfers": {
+    "mirror": {
+      "at": "2026-12-14T07:47:16.970+00:00",
+      "id": "d7e01c3b88b65e94f2024e76a944af0e23aebc91dafd2534f561146d15cd643d",
+      "retrieval_s": 23.976189,
+      "sha256_s": 33.977994
+    },
+    "independent": {
+      "at": "2026-12-14T07:48:23.648+00:00",
+      "id": "285e8ded5bbb4d483934663c556df365206134f3f2a1bb59d3cc4cc4373da937",
+      "retrieval_s": 33.612237,
+      "sha256_s": 33.065042
+    }
+  },
+  "anchor": {
+    "parent": {
+      "height": 4330264,
+      "cids": [
+        "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+        "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+        "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+      ],
+      "parents": [
+        "bafy2bzacedotmdai2gjnyklbrf7akesvqjxwrefmo4z2i74es7z4om7vwue2o",
+        "bafy2bzacedxwaz2yowrhpaceghfqbhbgfbjq3cvokjoxzvc64tznebymwjjry",
+        "bafy2bzaceapaivcezot5s7zmf3wp7j6tu5adb7xuc6qqi3zui4qfd4oiko4ee",
+        "bafy2bzaceccnvwmo72a6m5rqohm2lkbcsarchjswt3ceevgabzrxwwxhzjwsq"
+      ],
+      "parent_state_root": "bafy2bzacedeyfo6mjfd7irks6ezvyelhlnev7bhsggc7hbhewkah7agkxs7m6"
+    },
+    "child": {
+      "height": 4330265,
+      "cids": [
+        "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq",
+        "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g",
+        "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+      ],
+      "parents": [
+        "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+        "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+        "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+      ],
+      "parent_state_root": "bafy2bzacebzz2ejrs2qh4cmvtlfaptktbraep2aaypjmlgavdrycx6veypark"
+    },
+    "cert": {
+      "GPBFTInstance": 812582,
+      "ECChain": [
+        {
+          "Key": [
+            {
+              "/": "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64"
+            },
+            {
+              "/": "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm"
+            },
+            {
+              "/": "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+            }
+          ],
+          "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "Epoch": 4330264,
+          "PowerTable": {
+            "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+          }
+        },
+        {
+          "Key": [
+            {
+              "/": "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq"
+            },
+            {
+              "/": "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g"
+            },
+            {
+              "/": "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+            }
+          ],
+          "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "Epoch": 4330265,
+          "PowerTable": {
+            "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+          }
+        }
+      ],
+      "SupplementalData": {
+        "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "PowerTable": {
+          "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+        }
+      },
+      "Signers": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "Signature": "tbwIVOC9lzMHk1RCT+5b4IanDaLS9bYMk9jY5itxxZTd2ACaInyJLhLxZJB54a8SDB6dblrd80Ao80uKqIKTeFPonR8Vm06jo2AMroQa388TX/79x+HgT8Y23epkSazN"
+    },
+    "reference_head": 4330270,
+    "wall_epoch": 4330270,
+    "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+  },
+  "conclusions": {
+    "independent_production": "AT_LEAST_THREE_SUCCESSIVE_PUBLICATIONS",
+    "cross_client_correctness": "FOUR_FIXED_CHECKPOINTS",
+    "live_readiness": "FOUR_VERIFIED",
+    "day_comparison": "MET",
+    "checkpoint_comparison": {
+      "lotus": {
+        "seconds_saved": 2167.621,
+        "percent_saved": 84.747,
+        "passes": true
+      },
+      "forest": {
+        "seconds_saved": 1587.984,
+        "percent_saved": 93.461,
+        "passes": true
+      }
+    },
+    "live_comparison": {
+      "lotus": {
+        "seconds_saved": 2122.609,
+        "percent_saved": 78.806,
+        "passes": true
+      },
+      "forest": {
+        "seconds_saved": 1613.266,
+        "percent_saved": 86.534,
+        "passes": true
+      }
+    },
+    "live_threshold": "MET"
+  },
+  "cache": {
+    "parameters": {
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-0170db1f394b35d995252228ee359194b13199d259380541dc529fb0099096b0.vk": "e8a9e3af7edbf6692d1ae79183ae6b90b5224a1fe6fc30ed9664ed4310ca18a5",
+      "v28-stacked-proof-of-replication-merkletree-poseidon_hasher-8-0-0-sha256_hasher-6babf46ce344ae495d558e7770a585b2382d54f225af8ed0397b8be7c3fcd472.vk": "9ce7ed4482c2db34a46afc2a5daa85857aa18be04a49aa2c8eae954be97e9584",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-7d739b8cf60f1b0709eeebee7730e297683552e4b69cab6984ec0285663c5781.vk": "b8a075bcfc93df4b57700197f558a32a8166ea4ea16e4cd6bdc05e1d3751b665",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-3ea05428c9d11689f23529cde32fd30aabd50f7d2c93657c1d3650bca3e8ea9e.vk": "65f62b0d9d023d4bdd4557950bba958e55a4a742bcda631615423207062a83e4",
+      "v28-empty-sector-update-poseidon-merkletree-poseidon_hasher-8-8-0-3b7f44a9362e3985369454947bc94022e118211e49fd672d52bec1cbfd599d18.vk": "7b053f64ff484bb2c67d44f4bcb52d16e54e6c27c2506d77c7544d7453c0f1a4",
+      "v28-empty-sector-update-merkletree-poseidon_hasher-8-0-0-92180959e1918d26350b8e6cfe217bbdd0a2d8de51ebec269078b364b715ad63.vk": "baee9d89a0444ff6a7c311c4112ec907699c987ca78aa07a379d98e187488a03",
+      "v28-empty-sector-update-merkletree-poseidon_hasher-8-8-2-102e1444a7e9a97ebf1e3d6855dcc77e66c011ea66f936d9b2c508f87f2f83a7.vk": "d9407b9a833875341ac8d85ff0a232861e99278052f011b7a47494811407e47c",
+      "v28-empty-sector-update-merkletree-poseidon_hasher-8-8-0-3b7f44a9362e3985369454947bc94022e118211e49fd672d52bec1cbfd599d18.vk": "95229c53dde0fd7b6ae0af0e9ed0faf881fe5289a81dbd353d827030d40dae0b",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-0cfb4f178bbb71cf2ecfcd42accce558b27199ab4fb59cb78f2483fe21ef36d9.vk": "e74cad595e5b8a2252fef803256d917402891c5808b61a029019fd0d33208204",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-8-0-0377ded656c6f524f1618760bffe4e0a1c51d5a70c4509eedae8a27555733edc.vk": "aba8f6990db916727bfaa16a4b97ac2e6f5bb09c001f651e77b04e6c2c548817",
+      "v28-fil-inner-product-v1.srs": "c06fd71ecb9fffedb98d7b59f6b960c7ff4197d7533a20d7f843095315bdfbe3",
+      "v28-empty-sector-update-merkletree-poseidon_hasher-8-0-0-61fa69f38b9cc771ba27b670124714b4ea77fbeae05e377fb859c4a43b73a30c.vk": "3a116850a7fd5cc25a06cab9aedf13829295ed2b78ac9551b9727d6f2bcac299",
+      "v28-empty-sector-update-poseidon-merkletree-poseidon_hasher-8-8-2-102e1444a7e9a97ebf1e3d6855dcc77e66c011ea66f936d9b2c508f87f2f83a7.vk": "3f72b6a48ebc3cbc5439c7fffa53ad20cf5f8b0e9f085c877668ba66cd2b29da",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-5294475db5237a2e83c3e52fd6c2b03859a1831d45ed08c4f35dbf9a803165a9.vk": "04708a40a935a5cf06eaf7d1042177073fea3eca9c618f51b541fc9b9398e30a",
+      "v28-stacked-proof-of-replication-merkletree-poseidon_hasher-8-8-0-sha256_hasher-82a357d2f2ca81dc61bb45f4a762807aedee1b0a53fd6c4e77b46a01bfef7820.vk": "197b42aedeac5ed1bcd4f0c334d30f7142ecf10f89096f32cbcaa45dc2e4f0a1",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-0-0-50c7368dea9593ed0989e70974d28024efa9d156d585b7eea1be22b2e753f331.vk": "8110ff4a8934f84839621e81ba997b92db34554fc73c3b99264f88d7a1fa69c0",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-8-2-2627e4006b67f99cef990c0a47d5426cb7ab0a0ad58fc1061547bf2d28b09def.vk": "4c20b675f85209698da6066ca294e9e7cab63da70f7a09b404ea40fd600711f9",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-8-2-b62098629d07946e9028127e70295ed996fe3ed25b0f9f88eb610a0ab4385a3c.vk": "917127a23a12d26da65cb7558559721f059ef012d92c8d00bf52344a12444d3a",
+      "v28-empty-sector-update-merkletree-poseidon_hasher-8-0-0-fb9e095bebdd77511c0269b967b4d87ba8b8a525edaa0e165de23ba454510194.vk": "78ea20ceb955d14b427897ea261155cc0637dcabf2dcca04c693805e4d0dd45a",
+      "v28-proof-of-spacetime-fallback-merkletree-poseidon_hasher-8-8-0-559e581f022bb4e4ec6e719e563bf0e026ad6de42e56c18714a2c692b1b88d7e.vk": "154812fc7e858dde01c2ca1affe61a139edc0e26e0ea4ac17e3e35985c20aee5",
+      "v28-stacked-proof-of-replication-merkletree-poseidon_hasher-8-0-0-sha256_hasher-ecd683648512ab1765faa2a5f14bab48f676e633467f0aa8aad4b55dcb0652bb.vk": "30253835bb096561ded5a3bbbd1be49d259949a677ef5d28aeba056c6f85b143",
+      "v28-stacked-proof-of-replication-merkletree-poseidon_hasher-8-0-0-sha256_hasher-032d3138d22506ec0082ed72b2dcba18df18477904e35bafee82b3793b06832f.vk": "731aecd877c3c493e2b5f0f511158fdd21781c972f55c2ff1b95eae649615afd",
+      "v28-stacked-proof-of-replication-merkletree-poseidon_hasher-8-8-2-sha256_hasher-96f1b4a04c5c51e4759bbf224bbc2ef5a42c7100f16ec0637123f16a845ddfb2.vk": "5e69b16efdcca3277c9c274120f826462304c78a3f670c8a9ac5f77048f56706"
+    },
+    "actor_bundle": "8fc3c5c706ef3701bf8705a1fb424eea4506b78af3b60d9d5d6f34ee6339eb5e"
+  },
+  "mirror_id": "d7e01c3b88b65e94f2024e76a944af0e23aebc91dafd2534f561146d15cd643d",
+  "bootstrap": {
+    "observations": [
+      {
+        "at": "2026-12-13T07:20:26.499+00:00",
+        "elapsed_s": 159.18,
+        "reference": {
+          "time": "2026-12-13T07:20:26.477+00:00",
+          "head": 4327334,
+          "cids": [
+            "bafy2bzaceaeidmzl5iisk7dsmphfrexbnjeafazzjyokruuymf4r67xncweo4"
+          ],
+          "f3": 4327329,
+          "instance": 809663,
+          "certificate": {
+            "GPBFTInstance": 809663,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk"
+                  },
+                  {
+                    "/": "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe"
+                  },
+                  {
+                    "/": "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327328,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "obfloK9ooc7G8A2D924FG4JYUhVUsnwTuOysJwEAYC+xiWpFbiX6JkkQzzf+pCSaDQdESW3qpZ1y6LzaQa3xvOZaTYDkS3+bwcK/Eo7gQk9uT/R5p9NBsPY08xjN1kpS"
+          }
+        },
+        "local": {
+          "time": "2026-12-13T07:20:26.541+00:00",
+          "head": 4327333,
+          "cids": [
+            "bafy2bzacecxrohbesz5wrqghhwqebw6kbot46wdnlaglyseo2ru5jymoud4yq"
+          ],
+          "f3": 4327329,
+          "instance": 809663,
+          "certificate": {
+            "GPBFTInstance": 809663,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk"
+                  },
+                  {
+                    "/": "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe"
+                  },
+                  {
+                    "/": "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+                  }
+                ],
+                "Epoch": 4327328,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "obfloK9ooc7G8A2D924FG4JYUhVUsnwTuOysJwEAYC+xiWpFbiX6JkkQzzf+pCSaDQdESW3qpZ1y6LzaQa3xvOZaTYDkS3+bwcK/Eo7gQk9uT/R5p9NBsPY08xjN1kpS"
+          }
+        },
+        "lag": 1,
+        "anchor": {
+          "parent": {
+            "height": 4327328,
+            "cids": [
+              "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk",
+              "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe",
+              "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+            ],
+            "parents": [
+              "bafy2bzaceawe265de647eno6ad7wh7ddinfzzxa3ouh5a23smjk7zj5fps344",
+              "bafy2bzaced2guthtyfzispgjhso53ar45k2h6m7pjog3jig3phno6penuei7y",
+              "bafy2bzacecebmf3ftdptmzwxpmimjtly7q67qixg5c3es4pu6imfc7jhdednu",
+              "bafy2bzacecg5e4c7yr6xfckgpu37m4ottjbinpfros5iszl6rltoxul5papsa"
+            ],
+            "parent_state_root": "bafy2bzacechwf6enufj2n5wigyj4kr2ivz4lf53cwh76ktgv3oufigchhoafi"
+          },
+          "child": {
+            "height": 4327329,
+            "cids": [
+              "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk",
+              "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc",
+              "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns",
+              "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+            ],
+            "parents": [
+              "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk",
+              "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe",
+              "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+            ],
+            "parent_state_root": "bafy2bzacecykjsfbxrljfi37nzh7su7c4xliasege23dwvrb3g7wulfhpz6i4"
+          },
+          "cert": {
+            "GPBFTInstance": 809663,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk"
+                  },
+                  {
+                    "/": "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe"
+                  },
+                  {
+                    "/": "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+                  }
+                ],
+                "Epoch": 4327328,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "obfloK9ooc7G8A2D924FG4JYUhVUsnwTuOysJwEAYC+xiWpFbiX6JkkQzzf+pCSaDQdESW3qpZ1y6LzaQa3xvOZaTYDkS3+bwcK/Eo7gQk9uT/R5p9NBsPY08xjN1kpS"
+          },
+          "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+        }
+      },
+      {
+        "at": "2026-12-13T07:20:56.927+00:00",
+        "elapsed_s": 189.608,
+        "reference": {
+          "time": "2026-12-13T07:20:56.914+00:00",
+          "head": 4327335,
+          "cids": [
+            "bafy2bzacecafdxi5ipu7bqmyam4n6vqwpwilvnzeepnmvbd3hsplrqynva7t6"
+          ],
+          "f3": 4327330,
+          "instance": 809664,
+          "certificate": {
+            "GPBFTInstance": 809664,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "iwBy1g7BM30ZIcmYYDgkbI7cep77quOQWpjF+OXhAbvWo4BEayM3WOKeF2jJJ4m3BwxajtVLXvhqkz/9gEHY0sgfCa/+UMdb5k/hVTwFT1CBSZUifN1kBbNxLP0gkNWz"
+          }
+        },
+        "local": {
+          "time": "2026-12-13T07:20:56.953+00:00",
+          "head": 4327335,
+          "cids": [
+            "bafy2bzacecafdxi5ipu7bqmyam4n6vqwpwilvnzeepnmvbd3hsplrqynva7t6"
+          ],
+          "f3": 4327330,
+          "instance": 809664,
+          "certificate": {
+            "GPBFTInstance": 809664,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "iwBy1g7BM30ZIcmYYDgkbI7cep77quOQWpjF+OXhAbvWo4BEayM3WOKeF2jJJ4m3BwxajtVLXvhqkz/9gEHY0sgfCa/+UMdb5k/hVTwFT1CBSZUifN1kBbNxLP0gkNWz"
+          }
+        },
+        "lag": 0,
+        "anchor": {
+          "parent": {
+            "height": 4327329,
+            "cids": [
+              "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk",
+              "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc",
+              "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns",
+              "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+            ],
+            "parents": [
+              "bafy2bzaceciwrza6ylfmk7o644zyildslo6rbfcrh7dfvh5fl6grd7lros5qk",
+              "bafy2bzaceapgxqp6opoqv52p6feemm3eezpdzamnbuheaxq5a7qfe7pux7exe",
+              "bafy2bzacea7bpdiqpjmypoh3hmnv4xpau537u66nzobmsjksc4esfg2ezjrsi"
+            ],
+            "parent_state_root": "bafy2bzacecykjsfbxrljfi37nzh7su7c4xliasege23dwvrb3g7wulfhpz6i4"
+          },
+          "child": {
+            "height": 4327330,
+            "cids": [
+              "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye",
+              "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu",
+              "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+            ],
+            "parents": [
+              "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk",
+              "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc",
+              "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns",
+              "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+            ],
+            "parent_state_root": "bafy2bzacebrizkj3kt3xxdqjgljbtz53gxveco23nsy5jgs53p3ndapsuhkfk"
+          },
+          "cert": {
+            "GPBFTInstance": 809664,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk"
+                  },
+                  {
+                    "/": "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc"
+                  },
+                  {
+                    "/": "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns"
+                  },
+                  {
+                    "/": "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+                  }
+                ],
+                "Epoch": 4327329,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "iwBy1g7BM30ZIcmYYDgkbI7cep77quOQWpjF+OXhAbvWo4BEayM3WOKeF2jJJ4m3BwxajtVLXvhqkz/9gEHY0sgfCa/+UMdb5k/hVTwFT1CBSZUifN1kBbNxLP0gkNWz"
+          },
+          "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+        }
+      },
+      {
+        "at": "2026-12-13T07:21:26.129+00:00",
+        "elapsed_s": 218.81,
+        "reference": {
+          "time": "2026-12-13T07:21:26.109+00:00",
+          "head": 4327335,
+          "cids": [
+            "bafy2bzacecafdxi5ipu7bqmyam4n6vqwpwilvnzeepnmvbd3hsplrqynva7t6"
+          ],
+          "f3": 4327331,
+          "instance": 809665,
+          "certificate": {
+            "GPBFTInstance": 809665,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq"
+                  },
+                  {
+                    "/": "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6"
+                  },
+                  {
+                    "/": "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg"
+                  },
+                  {
+                    "/": "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta"
+                  },
+                  {
+                    "/": "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+                  }
+                ],
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "Epoch": 4327331,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                }
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "hWdH90B1sdIPkQP241mxB2MRXnLRpxl1nyIJh8vRctfNT0iKLL6ptrdkd64IecjiCKXOlE5vkj2C/RgvyVsZGUB1N3HurrXpi75wLsYfBmAdNgN/Vj3xVyg07X3IcNJN"
+          }
+        },
+        "local": {
+          "time": "2026-12-13T07:21:26.177+00:00",
+          "head": 4327336,
+          "cids": [
+            "bafy2bzaced3v57nshronps2uhctaegyuc3ko3diwlmbkbvjwt2x6eodonpxcq",
+            "bafy2bzacedfiat6zjz3ybhfvomdz6ulvlkuxxrvcc7qgkqbubzc6yxggczbqy",
+            "bafy2bzacebgpvbeye25svjix4phhhwcjbdpgp2rlgmsv4i67k3hzeezhadrkm"
+          ],
+          "f3": 4327331,
+          "instance": 809665,
+          "certificate": {
+            "GPBFTInstance": 809665,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq"
+                  },
+                  {
+                    "/": "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6"
+                  },
+                  {
+                    "/": "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg"
+                  },
+                  {
+                    "/": "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta"
+                  },
+                  {
+                    "/": "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+                  }
+                ],
+                "Epoch": 4327331,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "hWdH90B1sdIPkQP241mxB2MRXnLRpxl1nyIJh8vRctfNT0iKLL6ptrdkd64IecjiCKXOlE5vkj2C/RgvyVsZGUB1N3HurrXpi75wLsYfBmAdNgN/Vj3xVyg07X3IcNJN"
+          }
+        },
+        "lag": -1,
+        "anchor": {
+          "parent": {
+            "height": 4327330,
+            "cids": [
+              "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye",
+              "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu",
+              "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+            ],
+            "parents": [
+              "bafy2bzacebnjqks5sjimdxm76vm7upywt3frwwa5izj7yotif2gnf7bdfsylk",
+              "bafy2bzacedmblou5b7cj5bg6o5sn2tppk5gerzyvzhz7ckppkrzxpgtd3p7gc",
+              "bafy2bzacebe7oari2exo7portywlsydeby337etx2v7p3su2g6shajdgehpns",
+              "bafy2bzaceb7y6arpbzejjfd2pcq7xbnpy44ey25r4ojn6h7inrfwbscqmiwyu"
+            ],
+            "parent_state_root": "bafy2bzacebrizkj3kt3xxdqjgljbtz53gxveco23nsy5jgs53p3ndapsuhkfk"
+          },
+          "child": {
+            "height": 4327331,
+            "cids": [
+              "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq",
+              "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6",
+              "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg",
+              "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta",
+              "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+            ],
+            "parents": [
+              "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye",
+              "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu",
+              "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+            ],
+            "parent_state_root": "bafy2bzaceaz4k3sk4k5fgb2vyhhnnxn5ipjqgexrvljdnaqjazur7ms5lcqvw"
+          },
+          "cert": {
+            "GPBFTInstance": 809665,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq"
+                  },
+                  {
+                    "/": "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6"
+                  },
+                  {
+                    "/": "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg"
+                  },
+                  {
+                    "/": "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta"
+                  },
+                  {
+                    "/": "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+                  }
+                ],
+                "Epoch": 4327331,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "hWdH90B1sdIPkQP241mxB2MRXnLRpxl1nyIJh8vRctfNT0iKLL6ptrdkd64IecjiCKXOlE5vkj2C/RgvyVsZGUB1N3HurrXpi75wLsYfBmAdNgN/Vj3xVyg07X3IcNJN"
+          },
+          "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+        },
+        "proof": {
+          "height": 4327330,
+          "cids": [
+            "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye",
+            "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu",
+            "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+          ],
+          "computed_root": "bafy2bzaceaz4k3sk4k5fgb2vyhhnnxn5ipjqgexrvljdnaqjazur7ms5lcqvw",
+          "child_cids": [
+            "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq",
+            "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6",
+            "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg",
+            "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta",
+            "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+          ],
+          "head_height": 4327336,
+          "f3_height": 4327331,
+          "certificate": {
+            "GPBFTInstance": 809665,
+            "ECChain": [
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacebpttrooo5lrmfbgaqzoptgnxfcojtru5lolvcs2c4unert4twmye"
+                  },
+                  {
+                    "/": "bafy2bzacec5pp7g65kppv2aqnlz2foztmuybg3u3mx2coucuilanblwgrfkwu"
+                  },
+                  {
+                    "/": "bafy2bzaceadce3loaoycau4t3wkk6c4d5tpsace64cvft3z2horxh33lq7kv4"
+                  }
+                ],
+                "Epoch": 4327330,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              },
+              {
+                "Key": [
+                  {
+                    "/": "bafy2bzacec6f2udihyk5b6a3xetcwezblolqgt4dbrtpx7w5wbeuyrwyll5gq"
+                  },
+                  {
+                    "/": "bafy2bzaceb6vv55xhgrso2nzny43po4rl4hhh6nrh552jrx2tuwzbtryqtsf6"
+                  },
+                  {
+                    "/": "bafy2bzacecmibpw25tgctyxnw43bxlfe5wxaqbzlv56o3joupqbibjwthy5bg"
+                  },
+                  {
+                    "/": "bafy2bzacecpneaffpkebfkgil65y2n37waqqihi4dwf3mitvhdnrqxdkamyta"
+                  },
+                  {
+                    "/": "bafy2bzacebmwjnb6fofjbetxkwr7uf7frayknm4ejmjspzjpcp4f5zhykcbki"
+                  }
+                ],
+                "Epoch": 4327331,
+                "PowerTable": {
+                  "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+                },
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+              }
+            ],
+            "SupplementalData": {
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "PowerTable": {
+                "/": "bafy2bzaceao6gubx4qv3rm7l4g2yhtmwlfss22w5e3fbtodbxikazfxfdkbke"
+              }
+            },
+            "Signers": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "Signature": "hWdH90B1sdIPkQP241mxB2MRXnLRpxl1nyIJh8vRctfNT0iKLL6ptrdkd64IecjiCKXOlE5vkj2C/RgvyVsZGUB1N3HurrXpi75wLsYfBmAdNgN/Vj3xVyg07X3IcNJN"
+          }
+        }
+      }
+    ]
+  },
+  "exports": [
+    {
+      "target": 4327579,
+      "status": "PUBLISHED",
+      "height": 4327579,
+      "start_epoch": 4327584,
+      "peers": 12,
+      "started": "2026-12-13T09:25:02.564+00:00",
+      "produced_at": "2026-12-13T09:38:16.654+00:00",
+      "published_at": "2026-12-13T09:46:42.567+00:00",
+      "size": 9680935143,
+      "sha256": "893221a088f4a421bdbea7e121e9b94b934e5015b98b7dbb9f6364425590017d",
+      "validated_at": "2026-12-13T09:42:32.225+00:00",
+      "export_s": 794.085,
+      "validation_s": 255.49,
+      "publication_s": 60.849,
+      "tip": {
+        "cids": [
+          "bafy2bzacebisg5fn5f3tfo7jcyzzrp64nufgl7wb4rih7bdnpty5mlommi2sa",
+          "bafy2bzacea6aodjelpd4jbsenkmseglbp3dn2gle4rbksmdd6qqqq4k4243uu",
+          "bafy2bzacearux6rrkg5hv7dp5imjr6z3a35ersxkensu3kpfc2jgwmk3q7uxm"
+        ]
+      },
+      "source": {
+        "head": 4327584,
+        "instance": 809912
+      }
+    },
+    {
+      "target": 4327819,
+      "status": "PUBLISHED",
+      "height": 4327819,
+      "start_epoch": 4327824,
+      "peers": 12,
+      "started": "2026-12-13T11:25:10.722+00:00",
+      "produced_at": "2026-12-13T11:39:46.267+00:00",
+      "published_at": "2026-12-13T11:45:04.234+00:00",
+      "size": 9682168577,
+      "sha256": "415c0fa7f96007ba0c81691cc269d24f09ebed8ac76b37371b195792dbddd316",
+      "validated_at": "2026-12-13T11:44:31.416+00:00",
+      "export_s": 875.543,
+      "validation_s": 285.106,
+      "publication_s": 32.817,
+      "tip": {
+        "cids": [
+          "bafy2bzacedto2snylrv6nthnznaa6ehk4kntkhu36dmtk66bgykuzcdc75okq",
+          "bafy2bzacecbipqqdm6nuf63aimr554inq63t2mfzjf6owcmip5uzfnu7syi6m",
+          "bafy2bzacedpfrl6o6zauvs4kg3uezei7ggxevbxqkdnevmkdpz37oiooy2ise",
+          "bafy2bzaced5aratbhwacbxphxwmey4xa2fsm6ngeizrlptry2v6ph2szs3zwi"
+        ]
+      },
+      "source": {
+        "head": 4327824,
+        "instance": 810150
+      },
+      "produced_spacing_s": 7289.613,
+      "published_spacing_s": 7101.667
+    },
+    {
+      "target": 4328059,
+      "status": "PUBLISHED",
+      "height": 4328059,
+      "start_epoch": 4328064,
+      "peers": 12,
+      "started": "2026-12-13T13:25:17.776+00:00",
+      "produced_at": "2026-12-13T13:39:12.545+00:00",
+      "published_at": "2026-12-13T13:44:25.889+00:00",
+      "size": 9683330218,
+      "sha256": "ceb2fb422386ae48f280751478bf797ea80eae5923f5ecdb5a95b68110bdbf31",
+      "validated_at": "2026-12-13T13:43:53.193+00:00",
+      "export_s": 834.765,
+      "validation_s": 280.573,
+      "publication_s": 32.696,
+      "tip": {
+        "cids": [
+          "bafy2bzacecmdu2uae5zkfvlskggrshyz5tip4lowugnjnd6gsfsrkqzzex77c",
+          "bafy2bzaceb2pc2me2zvmwu7lfv2ayksj2j4royiiykveqfemggtxnj6vayc54",
+          "bafy2bzacedhho5xmx5c57jnkr5znpt2tdo5s227dfoac35uvfeqmxs43ghmzy"
+        ]
+      },
+      "source": {
+        "head": 4328064,
+        "instance": 810390
+      },
+      "produced_spacing_s": 7166.278,
+      "published_spacing_s": 7161.655
+    },
+    {
+      "target": 4328299,
+      "status": "PUBLISHED",
+      "height": 4328299,
+      "start_epoch": 4328304,
+      "peers": 12,
+      "started": "2026-12-13T15:25:11.584+00:00",
+      "produced_at": "2026-12-13T15:39:57.040+00:00",
+      "published_at": "2026-12-13T15:45:26.817+00:00",
+      "size": 9688125764,
+      "sha256": "046c95dba8ef5d268cc8c4209e3327f5be68ab1e968215d0352804b37c9f834c",
+      "validated_at": "2026-12-13T15:44:52.174+00:00",
+      "export_s": 885.454,
+      "validation_s": 295.006,
+      "publication_s": 34.643,
+      "tip": {
+        "cids": [
+          "bafy2bzacecwlqpovejphwvobgl54io3zciokiirlh7zn67phot6fjtd67lvjy",
+          "bafy2bzacea3jzwujk4esbwecodvlevccza352g6pmrvv3zigqfx6wbegpq2ke"
+        ]
+      },
+      "source": {
+        "head": 4328304,
+        "instance": 810627
+      },
+      "produced_spacing_s": 7244.495,
+      "published_spacing_s": 7260.928
+    },
+    {
+      "target": 4328539,
+      "status": "PUBLISHED",
+      "height": 4328539,
+      "start_epoch": 4328544,
+      "peers": 12,
+      "started": "2026-12-13T17:25:09.400+00:00",
+      "produced_at": "2026-12-13T17:41:21.269+00:00",
+      "published_at": "2026-12-13T17:46:52.785+00:00",
+      "size": 9688959051,
+      "sha256": "e564ecefe587d5402abfab1e1212d7b4cbb102be5781dd39aff39aca7adb2298",
+      "validated_at": "2026-12-13T17:46:19.166+00:00",
+      "export_s": 971.866,
+      "validation_s": 297.768,
+      "publication_s": 33.619,
+      "tip": {
+        "cids": [
+          "bafy2bzacecllfco6qir4b3tfqagfxaytubjjhqqyofl4lqnqy7fjz3ihjtr6y",
+          "bafy2bzacea5rgo2mfsa4rekyf4bt66ojvoxkairxs2vggxro6o4rx2phxoxwq",
+          "bafy2bzacecczybajy62kl4py7afifekh5qjwdxucypmtqkvvpdokblpwhwbws"
+        ]
+      },
+      "source": {
+        "head": 4328544,
+        "instance": 810865
+      },
+      "produced_spacing_s": 7284.229,
+      "published_spacing_s": 7285.968
+    },
+    {
+      "target": 4328779,
+      "status": "PUBLISHED",
+      "height": 4328779,
+      "start_epoch": 4328784,
+      "peers": 12,
+      "started": "2026-12-13T19:25:08.864+00:00",
+      "produced_at": "2026-12-13T19:39:48.865+00:00",
+      "published_at": "2026-12-13T19:46:06.502+00:00",
+      "size": 9690218348,
+      "sha256": "f9fad11850e2aa62565da5459a404fe0c5d2afefb3b301177db4c830c87f88dc",
+      "validated_at": "2026-12-13T19:45:31.128+00:00",
+      "export_s": 879.999,
+      "validation_s": 342.205,
+      "publication_s": 35.374,
+      "tip": {
+        "cids": [
+          "bafy2bzacea7oepwvwwaep7zbekcvvfripixheqrpcrinnzunccuunbpwkq3gy",
+          "bafy2bzaced3mfcl32ynsvevm3dlyzhpwmkx77r6ubel7hzauwlntuhlx7d4rc",
+          "bafy2bzacecyjwae2fj5i62bw2kkvlvo3dodu5n3rz3yfiwvbdbfa4m23hydbo",
+          "bafy2bzacedxrozbvv6igsy2m4h2r7gyrmr7eb7rpg66bnonyxghikwsf2pykc",
+          "bafy2bzaceadjsediassdpjs2ksamywiknhwxez7ed7vvpfhuoqxkdg6t4kzaw"
+        ]
+      },
+      "source": {
+        "head": 4328784,
+        "instance": 811105
+      },
+      "produced_spacing_s": 7107.596,
+      "published_spacing_s": 7153.717
+    },
+    {
+      "target": 4329019,
+      "status": "PUBLISHED",
+      "height": 4329019,
+      "start_epoch": 4329024,
+      "peers": 12,
+      "started": "2026-12-13T21:25:04.030+00:00",
+      "produced_at": "2026-12-13T21:42:18.242+00:00",
+      "published_at": "2026-12-13T21:47:38.819+00:00",
+      "size": 9690544500,
+      "sha256": "5cb8b32229795b797d455f0081042a2d8e14f27a564659794e5329c49c4169c8",
+      "validated_at": "2026-12-13T21:47:05.496+00:00",
+      "export_s": 1034.211,
+      "validation_s": 287.164,
+      "publication_s": 33.322,
+      "tip": {
+        "cids": [
+          "bafy2bzaceaxn2ikv52fheta6wmy2vapcvf2ovmma4ehxkffinmauez2tawgue",
+          "bafy2bzacebg4xlksaanvek5lkdrk7mxuphozq4755jn4czet2phx4sovney22",
+          "bafy2bzacebxkgxmspw7yvvxlwmmsac4hpxdych77nfwn4orfdokh36ykx4em4",
+          "bafy2bzaceaetjy3xrasyqi7ku4zizajijard4zhvxnqv4i6lattwfrxx2uvrs"
+        ]
+      },
+      "source": {
+        "head": 4329024,
+        "instance": 811345
+      },
+      "produced_spacing_s": 7349.377,
+      "published_spacing_s": 7292.317
+    },
+    {
+      "target": 4329259,
+      "status": "PUBLISHED",
+      "height": 4329259,
+      "start_epoch": 4329264,
+      "peers": 12,
+      "started": "2026-12-13T23:25:08.046+00:00",
+      "produced_at": "2026-12-13T23:39:21.114+00:00",
+      "published_at": "2026-12-13T23:45:23.058+00:00",
+      "size": 9690295664,
+      "sha256": "c8971f5ac725b43ed87b2c2e82ca0eaac4ba9cedd9b83803e655a4ca56b36560",
+      "validated_at": "2026-12-13T23:44:49.195+00:00",
+      "export_s": 853.066,
+      "validation_s": 328.001,
+      "publication_s": 33.863,
+      "tip": {
+        "cids": [
+          "bafy2bzacebidy24f7a3iog67pck2wrb3sedwim3vkf3n2iryiojtlwuwddhbo",
+          "bafy2bzacedwloa3ofx5fb6qmx4ppdqi3idcsldaikupn3ocn7c7gytpsdurfy"
+        ]
+      },
+      "source": {
+        "head": 4329264,
+        "instance": 811582
+      },
+      "produced_spacing_s": 7022.872,
+      "published_spacing_s": 7064.239
+    },
+    {
+      "target": 4329499,
+      "status": "PUBLISHED",
+      "height": 4329499,
+      "start_epoch": 4329504,
+      "peers": 12,
+      "started": "2026-12-14T01:25:07.622+00:00",
+      "produced_at": "2026-12-14T01:40:41.996+00:00",
+      "published_at": "2026-12-14T01:45:53.537+00:00",
+      "size": 9690537993,
+      "sha256": "cda71fc30fc3bd1dc9ac47d5ef2dc9c64d1e6ae9a7c694f2d363a155cdd5af76",
+      "validated_at": "2026-12-14T01:45:20.156+00:00",
+      "export_s": 934.372,
+      "validation_s": 278.079,
+      "publication_s": 33.381,
+      "tip": {
+        "cids": [
+          "bafy2bzacec7aflqlpm5a6kkf3yvytr65alvbu4ciuapsfraqr42d5aqwtt2gg",
+          "bafy2bzacedjmhshsfarj7kpg3lafzshjdn3isdl5miqpquryqoahtjcnjirno",
+          "bafy2bzaceanso33o4hbu43rsuqynab36d7gyyrvmxtsyilf75hi4iwppjf532",
+          "bafy2bzacea46gahsffmaigtedrdz65aubcit2pv6ataymjcx62c7rgyvxu7ho"
+        ]
+      },
+      "source": {
+        "head": 4329504,
+        "instance": 811819
+      },
+      "produced_spacing_s": 7280.882,
+      "published_spacing_s": 7230.479
+    },
+    {
+      "target": 4329739,
+      "status": "PUBLISHED",
+      "height": 4329739,
+      "start_epoch": 4329744,
+      "peers": 12,
+      "started": "2026-12-14T03:25:12.427+00:00",
+      "produced_at": "2026-12-14T03:43:23.710+00:00",
+      "published_at": "2026-12-14T03:49:25.199+00:00",
+      "size": 9691266224,
+      "sha256": "5a0800021f603a8578374327b257cf5fe3db58af7f6291c0dd39bec4a7a5437c",
+      "validated_at": "2026-12-14T03:48:40.160+00:00",
+      "export_s": 1091.28,
+      "validation_s": 316.344,
+      "publication_s": 45.039,
+      "tip": {
+        "cids": [
+          "bafy2bzacebwgxldasb3dj54nzcirssrjeyjym6oknydra5vux2b2dn6cw2ewm",
+          "bafy2bzacecw27cz4upuu4urgxhv2aw3c3ojcq2kf5ycoj3gdyi446sbvailjw",
+          "bafy2bzacedm3ncy7txnvcbwxhrdkqtovcvm4yc6bw7xy4unwxhilfbld74ick",
+          "bafy2bzacebbvjyjznfslbsvjv77nztafjpqcokyyy3lytb6onzpvnf6szl7ji"
+        ]
+      },
+      "source": {
+        "head": 4329744,
+        "instance": 812057
+      },
+      "produced_spacing_s": 7361.714,
+      "published_spacing_s": 7411.662
+    },
+    {
+      "target": 4329979,
+      "status": "PUBLISHED",
+      "height": 4329979,
+      "start_epoch": 4329984,
+      "peers": 12,
+      "started": "2026-12-14T05:25:09.353+00:00",
+      "produced_at": "2026-12-14T05:41:35.739+00:00",
+      "published_at": "2026-12-14T05:46:53.745+00:00",
+      "size": 9691901834,
+      "sha256": "a285ef4bf73ea84237fd612e5e133e368fd4bc2ef3396fbf3a21514a9e067316",
+      "validated_at": "2026-12-14T05:46:20.361+00:00",
+      "export_s": 986.384,
+      "validation_s": 284.489,
+      "publication_s": 33.383,
+      "tip": {
+        "cids": [
+          "bafy2bzaceas3dc3cuvu2ljenu626wuti4lctnfbnw27bmpdts4kn7jpmzbjqk",
+          "bafy2bzaceb46bqxlgiudffqbwtd43gkkndurne55j5hm6mphya77ihlj4uxl6",
+          "bafy2bzacedrwxr2zixv4u6yymam2yvmygkg3eudgntz3efqp7a24p3aeaofw2",
+          "bafy2bzacecctqqnpibmguuln4hxdwq2ytwspuiaupf3mcmmrw2wvaqpcb22ys"
+        ]
+      },
+      "source": {
+        "head": 4329984,
+        "instance": 812297
+      },
+      "produced_spacing_s": 7092.029,
+      "published_spacing_s": 7048.546
+    },
+    {
+      "target": 4330219,
+      "status": "PUBLISHED",
+      "height": 4330219,
+      "start_epoch": 4330224,
+      "peers": 12,
+      "started": "2026-12-14T07:25:07.731+00:00",
+      "produced_at": "2026-12-14T07:39:55.572+00:00",
+      "published_at": "2026-12-14T07:45:09.095+00:00",
+      "size": 9689691085,
+      "sha256": "285e8ded5bbb4d483934663c556df365206134f3f2a1bb59d3cc4cc4373da937",
+      "validated_at": "2026-12-14T07:44:35.978+00:00",
+      "export_s": 887.84,
+      "validation_s": 280.22,
+      "publication_s": 33.116,
+      "tip": {
+        "cids": [
+          "bafy2bzacebvbv4hsg7vwohre5at5kfvvdpbecy4qng6u4he5oyuq44625zcca",
+          "bafy2bzacebm6u2bzydda46hio7ntunhycyc6ee5w4m3urzzxmexjatq4l3acs",
+          "bafy2bzacecpurdfge4ytctw7uqvks5i6e6252ynjofw2v7zlf4gmikvhvs7ug",
+          "bafy2bzaceajzc56prptdi7yswispyuetat4mhtbmcy42ydorssngasux7lzgi"
+        ]
+      },
+      "source": {
+        "head": 4330224,
+        "instance": 812536
+      },
+      "produced_spacing_s": 7099.833,
+      "published_spacing_s": 7095.35
+    }
+  ],
+  "restores": [
+    {
+      "client": "lotus",
+      "case": "mirror",
+      "height": 4327200,
+      "status": "VERIFIED",
+      "started": "2026-12-14T07:49:02.696+00:00",
+      "import_s": 350.302,
+      "fixed_s": 2557.742,
+      "live_s": 2693.473,
+      "fixed_proof": {
+        "height": 4330264,
+        "cids": [
+          "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+          "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+          "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+        ],
+        "computed_root": "bafy2bzacebzz2ejrs2qh4cmvtlfaptktbraep2aaypjmlgavdrycx6veypark",
+        "child_cids": [
+          "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq",
+          "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g",
+          "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+        ],
+        "head_height": 4330284,
+        "f3_height": 4330352,
+        "certificate": {
+          "GPBFTInstance": 812669,
+          "ECChain": [
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzacec4lgvci5vmdfkkob2h7qs3k5bs6mmchp53qjc7r65g6ije3qfi7a"
+                },
+                {
+                  "/": "bafy2bzacebslkbvvfo7ligr3bmyu2hxnxvwtk2ggzs7ghzhlgblwskiys6k7o"
+                }
+              ],
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Epoch": 4330351,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              }
+            },
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzaceb5ywsxmt2u3r5yf5fxyuwj446wvyygnkpgh33kakgla54ut7hczq"
+                },
+                {
+                  "/": "bafy2bzacebjwsy6e24l7dnnkokebx7ft7lpanue5gr22pqcf3gjsujwfishv4"
+                },
+                {
+                  "/": "bafy2bzacecryv3om4ferl3uyl2q3mppqmjcehao6rcdopwoiliokc5yf5fzx4"
+                },
+                {
+                  "/": "bafy2bzaceax2kg7omggim3wgl55bx67orcj42g2lyizn7czugnvlyqwbfzboa"
+                }
+              ],
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Epoch": 4330352,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              }
+            }
+          ],
+          "SupplementalData": {
+            "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "PowerTable": {
+              "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+            }
+          },
+          "Signers": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "Signature": "j3L4Uana0QgPqjr57iaU4JyiJ5YY7F73kbXtoCGnbEH6A9T0cuClaAkbdhaXYZnID55IK0L13XRCDQGC0YuGW2u2pMJrTUvhFPvdlMwQKiNZFoz4sDSo8+bOqkTAjLlT"
+        }
+      },
+      "observations": [
+        {
+          "at": "2026-12-14T08:32:53.363+00:00",
+          "elapsed_s": 2630.666,
+          "reference": {
+            "time": "2026-12-14T08:32:53.340+00:00",
+            "head": 4330359,
+            "cids": [
+              "bafy2bzacebv4fwhfwyhygzcchp3ch3t6dkhcqnttiqzcszujohmxu2chzamyi",
+              "bafy2bzacecilypm2dtitqylh3ksgt322c74h63ycjlkhkj5e363tnavhrxk7i"
+            ],
+            "f3": 4330354,
+            "instance": 812671,
+            "certificate": {
+              "GPBFTInstance": 812671,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedca7tp7agqpvjtqy7ketd7sjxh4ir6sibndipfg7tx2utbfww34m"
+                    },
+                    {
+                      "/": "bafy2bzaceba6c5rrmqbtt3dag7qegejtmwwbashbpqnhuaadrjawonha24avy"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330353,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay"
+                    },
+                    {
+                      "/": "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq"
+                    },
+                    {
+                      "/": "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330354,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "sc7bqX/LwhSCFoDL/ckTuxJP6rqvp7gQ1t7ouG3r+2zSScK+HC7miLuNTpDzql98EPgm68VphFWsnbGO800qIjht4MH1rg7nqN7nM9oC5/jOBKsjA/ozUsqS/qfpkWlZ"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:32:53.403+00:00",
+            "head": 4330359,
+            "cids": [
+              "bafy2bzacecilypm2dtitqylh3ksgt322c74h63ycjlkhkj5e363tnavhrxk7i"
+            ],
+            "f3": 4330353,
+            "instance": 812670,
+            "certificate": {
+              "GPBFTInstance": 812670,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceb5ywsxmt2u3r5yf5fxyuwj446wvyygnkpgh33kakgla54ut7hczq"
+                    },
+                    {
+                      "/": "bafy2bzacebjwsy6e24l7dnnkokebx7ft7lpanue5gr22pqcf3gjsujwfishv4"
+                    },
+                    {
+                      "/": "bafy2bzacecryv3om4ferl3uyl2q3mppqmjcehao6rcdopwoiliokc5yf5fzx4"
+                    },
+                    {
+                      "/": "bafy2bzaceax2kg7omggim3wgl55bx67orcj42g2lyizn7czugnvlyqwbfzboa"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330352,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedca7tp7agqpvjtqy7ketd7sjxh4ir6sibndipfg7tx2utbfww34m"
+                    },
+                    {
+                      "/": "bafy2bzaceba6c5rrmqbtt3dag7qegejtmwwbashbpqnhuaadrjawonha24avy"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330353,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lAughWcgCsfY7mdjGsvMskuhHo9kw0oSFfh95oe13sYdDKU3grxC+LOORCQ5un+zGWcOHvaA7HFa/avzhbLIxvDsj8RQPBBCcDT5TmSq/BHVfQ0ma/ZD1U6qwXP/3dZq"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330352,
+              "cids": [
+                "bafy2bzaceb5ywsxmt2u3r5yf5fxyuwj446wvyygnkpgh33kakgla54ut7hczq",
+                "bafy2bzacebjwsy6e24l7dnnkokebx7ft7lpanue5gr22pqcf3gjsujwfishv4",
+                "bafy2bzacecryv3om4ferl3uyl2q3mppqmjcehao6rcdopwoiliokc5yf5fzx4",
+                "bafy2bzaceax2kg7omggim3wgl55bx67orcj42g2lyizn7czugnvlyqwbfzboa"
+              ],
+              "parents": [
+                "bafy2bzacec4lgvci5vmdfkkob2h7qs3k5bs6mmchp53qjc7r65g6ije3qfi7a",
+                "bafy2bzacebslkbvvfo7ligr3bmyu2hxnxvwtk2ggzs7ghzhlgblwskiys6k7o"
+              ],
+              "parent_state_root": "bafy2bzaceafcxm65mlwn2yosc7orlfhg4xobs7jy4wkko6safplah7r65iygs"
+            },
+            "child": {
+              "height": 4330353,
+              "cids": [
+                "bafy2bzacedca7tp7agqpvjtqy7ketd7sjxh4ir6sibndipfg7tx2utbfww34m",
+                "bafy2bzaceba6c5rrmqbtt3dag7qegejtmwwbashbpqnhuaadrjawonha24avy"
+              ],
+              "parents": [
+                "bafy2bzaceb5ywsxmt2u3r5yf5fxyuwj446wvyygnkpgh33kakgla54ut7hczq",
+                "bafy2bzacebjwsy6e24l7dnnkokebx7ft7lpanue5gr22pqcf3gjsujwfishv4",
+                "bafy2bzacecryv3om4ferl3uyl2q3mppqmjcehao6rcdopwoiliokc5yf5fzx4",
+                "bafy2bzaceax2kg7omggim3wgl55bx67orcj42g2lyizn7czugnvlyqwbfzboa"
+              ],
+              "parent_state_root": "bafy2bzacecthyx3ix4vtrlnjis6gxgirffypz4bha57ei6yor6o7ddfn6ygdk"
+            },
+            "cert": {
+              "GPBFTInstance": 812670,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceb5ywsxmt2u3r5yf5fxyuwj446wvyygnkpgh33kakgla54ut7hczq"
+                    },
+                    {
+                      "/": "bafy2bzacebjwsy6e24l7dnnkokebx7ft7lpanue5gr22pqcf3gjsujwfishv4"
+                    },
+                    {
+                      "/": "bafy2bzacecryv3om4ferl3uyl2q3mppqmjcehao6rcdopwoiliokc5yf5fzx4"
+                    },
+                    {
+                      "/": "bafy2bzaceax2kg7omggim3wgl55bx67orcj42g2lyizn7czugnvlyqwbfzboa"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330352,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedca7tp7agqpvjtqy7ketd7sjxh4ir6sibndipfg7tx2utbfww34m"
+                    },
+                    {
+                      "/": "bafy2bzaceba6c5rrmqbtt3dag7qegejtmwwbashbpqnhuaadrjawonha24avy"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330353,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lAughWcgCsfY7mdjGsvMskuhHo9kw0oSFfh95oe13sYdDKU3grxC+LOORCQ5un+zGWcOHvaA7HFa/avzhbLIxvDsj8RQPBBCcDT5TmSq/BHVfQ0ma/ZD1U6qwXP/3dZq"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:33:23.362+00:00",
+          "elapsed_s": 2660.666,
+          "reference": {
+            "time": "2026-12-14T08:33:23.340+00:00",
+            "head": 4330359,
+            "cids": [
+              "bafy2bzacebv4fwhfwyhygzcchp3ch3t6dkhcqnttiqzcszujohmxu2chzamyi",
+              "bafy2bzacecilypm2dtitqylh3ksgt322c74h63ycjlkhkj5e363tnavhrxk7i"
+            ],
+            "f3": 4330355,
+            "instance": 812672,
+            "certificate": {
+              "GPBFTInstance": 812672,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay"
+                    },
+                    {
+                      "/": "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq"
+                    },
+                    {
+                      "/": "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330354,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "sBANPDfQY2TyPePEfGLs4/Je2HPvgn6hlouXxnPvaXVCkDE/Wzlou6FjwdwWU+p3Aul1epHxh0Y5O0D6JN+MW66pWzbsNsV2hOkmxtM0hMGyEPA0f87b8lesxsvji1Wb"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:33:23.406+00:00",
+            "head": 4330360,
+            "cids": [
+              "bafy2bzacec4ffxkv2iuybomq5lmlqw4iojqhhpcw3rj45nhmoszicc43ewlo2",
+              "bafy2bzacebu7cu7ja44chugv65a52uea3uijxpafqwzrasagbbzc2w6z7wyji",
+              "bafy2bzacednu2oxqq5mep7jathslqlo7qun4cu44w2b6f7ml4hb7ii3aypgvu"
+            ],
+            "f3": 4330355,
+            "instance": 812672,
+            "certificate": {
+              "GPBFTInstance": 812672,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay"
+                    },
+                    {
+                      "/": "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq"
+                    },
+                    {
+                      "/": "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330354,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "sBANPDfQY2TyPePEfGLs4/Je2HPvgn6hlouXxnPvaXVCkDE/Wzlou6FjwdwWU+p3Aul1epHxh0Y5O0D6JN+MW66pWzbsNsV2hOkmxtM0hMGyEPA0f87b8lesxsvji1Wb"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330354,
+              "cids": [
+                "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay",
+                "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq",
+                "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+              ],
+              "parents": [
+                "bafy2bzacedca7tp7agqpvjtqy7ketd7sjxh4ir6sibndipfg7tx2utbfww34m",
+                "bafy2bzaceba6c5rrmqbtt3dag7qegejtmwwbashbpqnhuaadrjawonha24avy"
+              ],
+              "parent_state_root": "bafy2bzacebgpcyxebbvmf6ee6e4khyqcr45rpqmb7qmjmholfstguno3ukbh2"
+            },
+            "child": {
+              "height": 4330355,
+              "cids": [
+                "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u",
+                "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+              ],
+              "parents": [
+                "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay",
+                "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq",
+                "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+              ],
+              "parent_state_root": "bafy2bzacedgkmsskzm3z3tdycxqyeefqachpi2ogfz2mjwucrlvblxos7cruw"
+            },
+            "cert": {
+              "GPBFTInstance": 812672,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay"
+                    },
+                    {
+                      "/": "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq"
+                    },
+                    {
+                      "/": "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330354,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "sBANPDfQY2TyPePEfGLs4/Je2HPvgn6hlouXxnPvaXVCkDE/Wzlou6FjwdwWU+p3Aul1epHxh0Y5O0D6JN+MW66pWzbsNsV2hOkmxtM0hMGyEPA0f87b8lesxsvji1Wb"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:33:53.363+00:00",
+          "elapsed_s": 2690.666,
+          "reference": {
+            "time": "2026-12-14T08:33:53.314+00:00",
+            "head": 4330361,
+            "cids": [
+              "bafy2bzaced5w2jjfgzh6ptzpmjivlfkjvnp7wqlyezwl63h7b2btm7z635dja",
+              "bafy2bzaceaghm5svrk3bl5avi4qobziakdgmr4ipgm5qivsvwftr3ehq7kb34"
+            ],
+            "f3": 4330356,
+            "instance": 812673,
+            "certificate": {
+              "GPBFTInstance": 812673,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm"
+                    },
+                    {
+                      "/": "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm"
+                    },
+                    {
+                      "/": "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga"
+                    },
+                    {
+                      "/": "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330356,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "gAVmHJsHEKaFm++34QAnQoil5Rs34ReXFc3M6vMM4slWVEilJKyorlmGuWpp1fh9AWlWwmSF9HWplfe2qrw1/MseCD5CTgKsPPEWo42rewDaRk3wQavuNAJduQztKM1s"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:33:53.508+00:00",
+            "head": 4330361,
+            "cids": [
+              "bafy2bzaced5w2jjfgzh6ptzpmjivlfkjvnp7wqlyezwl63h7b2btm7z635dja",
+              "bafy2bzaceaghm5svrk3bl5avi4qobziakdgmr4ipgm5qivsvwftr3ehq7kb34"
+            ],
+            "f3": 4330356,
+            "instance": 812673,
+            "certificate": {
+              "GPBFTInstance": 812673,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm"
+                    },
+                    {
+                      "/": "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm"
+                    },
+                    {
+                      "/": "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga"
+                    },
+                    {
+                      "/": "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330356,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "lo2bGC5U4uoHr29kKWKPLwQqds9M4FyW6cvzweoMXRbHu9DYqxc1JW6XQ/DYdSonDSMsnmM8HtlLPWGAffmhWbf9nGrTrBpKncoYZPeIXtoFlfQ5sk7VrXNvcRXA8wTi"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330355,
+              "cids": [
+                "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u",
+                "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+              ],
+              "parents": [
+                "bafy2bzacea2wrslauvyucroluzngaramo56d2yxnwbx2bh3cba3faw7pwepay",
+                "bafy2bzacec4ctsusaiht5esbasdgeq2u2q3z4klkq5r4hjptj6rzkmorsi6nq",
+                "bafy2bzacebvwdmkconrtuljk42e2fgxot2o7hdw5fljfbar4uwjrldpqmxdpe"
+              ],
+              "parent_state_root": "bafy2bzacedgkmsskzm3z3tdycxqyeefqachpi2ogfz2mjwucrlvblxos7cruw"
+            },
+            "child": {
+              "height": 4330356,
+              "cids": [
+                "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm",
+                "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm",
+                "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga",
+                "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+              ],
+              "parents": [
+                "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u",
+                "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+              ],
+              "parent_state_root": "bafy2bzacec2h52xyoeh7chczidj35dt6wwy7mn2cpvfl6ozmuvvjt4uz6llmu"
+            },
+            "cert": {
+              "GPBFTInstance": 812673,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm"
+                    },
+                    {
+                      "/": "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm"
+                    },
+                    {
+                      "/": "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga"
+                    },
+                    {
+                      "/": "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330356,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "lo2bGC5U4uoHr29kKWKPLwQqds9M4FyW6cvzweoMXRbHu9DYqxc1JW6XQ/DYdSonDSMsnmM8HtlLPWGAffmhWbf9nGrTrBpKncoYZPeIXtoFlfQ5sk7VrXNvcRXA8wTi"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          },
+          "proof": {
+            "height": 4330355,
+            "cids": [
+              "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u",
+              "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+            ],
+            "computed_root": "bafy2bzacec2h52xyoeh7chczidj35dt6wwy7mn2cpvfl6ozmuvvjt4uz6llmu",
+            "child_cids": [
+              "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm",
+              "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm",
+              "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga",
+              "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+            ],
+            "head_height": 4330361,
+            "f3_height": 4330356,
+            "certificate": {
+              "GPBFTInstance": 812673,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebvplyn7ih6lovkbxzdtuki45rgdfcxrmzrmqslcj2ugufhqnry6u"
+                    },
+                    {
+                      "/": "bafy2bzacecz3vns27j5an52c2pns6223dfupxa265ylr6bmpjfmdepj4gkola"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330355,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacea6u7njy526jui7xzot47ci36upwxgcz7njurps3jfxit45zmoaxm"
+                    },
+                    {
+                      "/": "bafy2bzaceb4s6tfseeq7a7vlozyam76kd6fxqkc27abyhyjk5mq5m6axdbxvm"
+                    },
+                    {
+                      "/": "bafy2bzacedhljdthyyhetet7hjidhve3u5qs2cgvdf2la4hc23gcexyvbk6ga"
+                    },
+                    {
+                      "/": "bafy2bzacebhtka23whr55emqq7nstxofre5mxegba3qvpmisdtd3fvvqmz4c6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330356,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "lo2bGC5U4uoHr29kKWKPLwQqds9M4FyW6cvzweoMXRbHu9DYqxc1JW6XQ/DYdSonDSMsnmM8HtlLPWGAffmhWbf9nGrTrBpKncoYZPeIXtoFlfQ5sk7VrXNvcRXA8wTi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "client": "lotus",
+      "case": "independent",
+      "height": 4330219,
+      "status": "VERIFIED",
+      "started": "2026-12-14T08:35:40.170+00:00",
+      "import_s": 328.184,
+      "fixed_s": 390.121,
+      "live_s": 570.864,
+      "fixed_proof": {
+        "height": 4330264,
+        "cids": [
+          "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+          "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+          "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+        ],
+        "computed_root": "bafy2bzacebzz2ejrs2qh4cmvtlfaptktbraep2aaypjmlgavdrycx6veypark",
+        "child_cids": [
+          "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq",
+          "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g",
+          "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+        ],
+        "head_height": 4330275,
+        "f3_height": 4330371,
+        "certificate": {
+          "GPBFTInstance": 812688,
+          "ECChain": [
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzaced3iilvlofj4jdh35avp3ehj4hbyi2wge4utjzz4hwsp5i7dydoqy"
+                },
+                {
+                  "/": "bafy2bzacebkd42vctqquhhvq2mupp5sv4u7hya4cgolb2c2arbxxgu4nrpzue"
+                }
+              ],
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Epoch": 4330370,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              }
+            },
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzaceaz4f5p6li4uhwrybm2mukvk6fujjqzsxcu6yikj7tor4t25t7pyq"
+                },
+                {
+                  "/": "bafy2bzacece3s3pa5in5vzezdyw7zebpz6bqanog3ztuwjzgvfo6tcogddaoy"
+                },
+                {
+                  "/": "bafy2bzaceaszzpuoekspaghheegd3fgmx5d4xg4p7l43ydoatirpnvh5asr5q"
+                },
+                {
+                  "/": "bafy2bzacebtuwtd3uqki5miywye2vvrqpvj7yknh6t62nheycpfs3jfgbsaaa"
+                }
+              ],
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Epoch": 4330371,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              }
+            }
+          ],
+          "SupplementalData": {
+            "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "PowerTable": {
+              "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+            }
+          },
+          "Signers": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "Signature": "oRUFf3aRJgXi6XMIZEUvNo3grKRMf7KCPBMKw56BvFHmoHuZOdYWmpswzoprvu9WFIk+pnNbgshWarCyUe7DgpmApa5O3quQtq0qCI6BO3Fi8ST5sOfEtC47WPgDnPmH"
+        }
+      },
+      "observations": [
+        {
+          "at": "2026-12-14T08:44:09.599+00:00",
+          "elapsed_s": 509.429,
+          "reference": {
+            "time": "2026-12-14T08:44:09.560+00:00",
+            "head": 4330381,
+            "cids": [
+              "bafy2bzacebybjyv4m55m6yzkggjj6ry3mk2yd4ygqvujzd5y7uvmbuihtr254",
+              "bafy2bzacebjdot4x6rvtal3hmgwi2lt26whl4hju7dshcnvsd5qvtwxw45vnc",
+              "bafy2bzacedgdvpzcv3xy6opzg3xd7pacjlbrdszak7welh7bhyt332uld5bku",
+              "bafy2bzacec7cf6nsqekab4ro35s27emxpe2aa6zxrl6gsax5nanzabwsy6iay"
+            ],
+            "f3": 4330377,
+            "instance": 812693,
+            "certificate": {
+              "GPBFTInstance": 812693,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceb5xvqbryvucuqljb4okys7mnddd3edowpy3zuw4ewvfg22eqmeq6"
+                    },
+                    {
+                      "/": "bafy2bzaceb5e5fcoa7khop3ptz45qjlzjw76yqk6xfoggma2dvaqfqcjodadq"
+                    },
+                    {
+                      "/": "bafy2bzaceb72xhv7tibfafbae23rci3skigds6keo3booj3xd5ha6yf3mnddw"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330374,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria"
+                    },
+                    {
+                      "/": "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua"
+                    },
+                    {
+                      "/": "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm"
+                    },
+                    {
+                      "/": "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330375,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "t0Y+eWMcti0a43KFnIlOGNkIr7jtdu/yjo++17Q+kbWtCkDA48RHcGyec1/yZ9ESFKQswLXT2P4RLp3PseSHXQdIgbHT1Wy1M6AecBH6hTQcaT/Ia/vT16wJ6V0O9kh8"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:44:09.636+00:00",
+            "head": 4330382,
+            "cids": [
+              "bafy2bzacebt57eyrtz4w4j5cirfcc4xu6kelsog5ufyxug6ycgacarrfks6py",
+              "bafy2bzaceau32lleembdybqdmshjgsm2fqqkvscujldh65aplholcmbfgyveg"
+            ],
+            "f3": 4330377,
+            "instance": 812693,
+            "certificate": {
+              "GPBFTInstance": 812693,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceb5xvqbryvucuqljb4okys7mnddd3edowpy3zuw4ewvfg22eqmeq6"
+                    },
+                    {
+                      "/": "bafy2bzaceb5e5fcoa7khop3ptz45qjlzjw76yqk6xfoggma2dvaqfqcjodadq"
+                    },
+                    {
+                      "/": "bafy2bzaceb72xhv7tibfafbae23rci3skigds6keo3booj3xd5ha6yf3mnddw"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330374,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria"
+                    },
+                    {
+                      "/": "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua"
+                    },
+                    {
+                      "/": "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm"
+                    },
+                    {
+                      "/": "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330375,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "t0Y+eWMcti0a43KFnIlOGNkIr7jtdu/yjo++17Q+kbWtCkDA48RHcGyec1/yZ9ESFKQswLXT2P4RLp3PseSHXQdIgbHT1Wy1M6AecBH6hTQcaT/Ia/vT16wJ6V0O9kh8"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330375,
+              "cids": [
+                "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria",
+                "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua",
+                "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm",
+                "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+              ],
+              "parents": [
+                "bafy2bzaceb5xvqbryvucuqljb4okys7mnddd3edowpy3zuw4ewvfg22eqmeq6",
+                "bafy2bzaceb5e5fcoa7khop3ptz45qjlzjw76yqk6xfoggma2dvaqfqcjodadq",
+                "bafy2bzaceb72xhv7tibfafbae23rci3skigds6keo3booj3xd5ha6yf3mnddw"
+              ],
+              "parent_state_root": "bafy2bzaceagfwf7ryioajkzvpp2yn3rxgr3cqbcoc4b6tsrfzrpzblen6culg"
+            },
+            "child": {
+              "height": 4330377,
+              "cids": [
+                "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq",
+                "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni",
+                "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+              ],
+              "parents": [
+                "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria",
+                "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua",
+                "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm",
+                "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+              ],
+              "parent_state_root": "bafy2bzacecuyqtwtdzhyfrofqbwc5oq7a7gtmcrypn3t7qemepgaxl7w3wmq6"
+            },
+            "cert": {
+              "GPBFTInstance": 812693,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceb5xvqbryvucuqljb4okys7mnddd3edowpy3zuw4ewvfg22eqmeq6"
+                    },
+                    {
+                      "/": "bafy2bzaceb5e5fcoa7khop3ptz45qjlzjw76yqk6xfoggma2dvaqfqcjodadq"
+                    },
+                    {
+                      "/": "bafy2bzaceb72xhv7tibfafbae23rci3skigds6keo3booj3xd5ha6yf3mnddw"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330374,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria"
+                    },
+                    {
+                      "/": "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua"
+                    },
+                    {
+                      "/": "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm"
+                    },
+                    {
+                      "/": "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330375,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "t0Y+eWMcti0a43KFnIlOGNkIr7jtdu/yjo++17Q+kbWtCkDA48RHcGyec1/yZ9ESFKQswLXT2P4RLp3PseSHXQdIgbHT1Wy1M6AecBH6hTQcaT/Ia/vT16wJ6V0O9kh8"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:44:38.727+00:00",
+          "elapsed_s": 538.556,
+          "reference": {
+            "time": "2026-12-14T08:44:38.707+00:00",
+            "head": 4330383,
+            "cids": [
+              "bafy2bzacecgu4tjqod5b634no7zxenlyxncobhhj5xudfehutgjx5rv4gzxs6",
+              "bafy2bzacebjwhx2lhompocr3atezv25wjs2mtbonyvz4dqyt3nq2jxdjbwnmi",
+              "bafy2bzacedsrtefaai2c27b2mbpf7rg45n7ow7hfr2eqw4m4ybh3m2pklljpi"
+            ],
+            "f3": 4330378,
+            "instance": 812694,
+            "certificate": {
+              "GPBFTInstance": 812694,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kzgJJWgL0Lkwz8KXYKsEZN/82YHolb7EuKVtHg5a6LBOE7MFd9pMSSLc7l8ynInVEKXDxllWK1qMjkfKNQ0Z4VVNCXvRYZaBi+Z9lN/uN83e09mfzPPY3b5VjaXO6YjI"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:44:38.767+00:00",
+            "head": 4330383,
+            "cids": [
+              "bafy2bzacecgu4tjqod5b634no7zxenlyxncobhhj5xudfehutgjx5rv4gzxs6",
+              "bafy2bzacebjwhx2lhompocr3atezv25wjs2mtbonyvz4dqyt3nq2jxdjbwnmi",
+              "bafy2bzacedsrtefaai2c27b2mbpf7rg45n7ow7hfr2eqw4m4ybh3m2pklljpi"
+            ],
+            "f3": 4330378,
+            "instance": 812694,
+            "certificate": {
+              "GPBFTInstance": 812694,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kzgJJWgL0Lkwz8KXYKsEZN/82YHolb7EuKVtHg5a6LBOE7MFd9pMSSLc7l8ynInVEKXDxllWK1qMjkfKNQ0Z4VVNCXvRYZaBi+Z9lN/uN83e09mfzPPY3b5VjaXO6YjI"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330377,
+              "cids": [
+                "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq",
+                "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni",
+                "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+              ],
+              "parents": [
+                "bafy2bzacebcl4sjcphch7xgqhropv7rs7fhfyxj5bmt226kttmv6bbouxjria",
+                "bafy2bzacecutk3p5jn4buvc2jp5q6j35uodpirhyef5exp7vjhxm4yii5q3ua",
+                "bafy2bzacecntphjm27ayjar7bahijnsgz4szpddreg7nwjbcbd3piv5o7ppkm",
+                "bafy2bzacebwix6s34exd5vbzdwl5cqd3y6k7odj3m53sts6nhfdes3gvksqdi"
+              ],
+              "parent_state_root": "bafy2bzacecuyqtwtdzhyfrofqbwc5oq7a7gtmcrypn3t7qemepgaxl7w3wmq6"
+            },
+            "child": {
+              "height": 4330378,
+              "cids": [
+                "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo",
+                "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u",
+                "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg",
+                "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau",
+                "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+              ],
+              "parents": [
+                "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq",
+                "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni",
+                "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+              ],
+              "parent_state_root": "bafy2bzacebqq5byqs2qkvw6zm3yebcf63qein6rmilqcq2wb6ui65b25llgzw"
+            },
+            "cert": {
+              "GPBFTInstance": 812694,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq"
+                    },
+                    {
+                      "/": "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni"
+                    },
+                    {
+                      "/": "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330377,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kzgJJWgL0Lkwz8KXYKsEZN/82YHolb7EuKVtHg5a6LBOE7MFd9pMSSLc7l8ynInVEKXDxllWK1qMjkfKNQ0Z4VVNCXvRYZaBi+Z9lN/uN83e09mfzPPY3b5VjaXO6YjI"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:45:08.718+00:00",
+          "elapsed_s": 568.548,
+          "reference": {
+            "time": "2026-12-14T08:45:08.699+00:00",
+            "head": 4330383,
+            "cids": [
+              "bafy2bzacecgu4tjqod5b634no7zxenlyxncobhhj5xudfehutgjx5rv4gzxs6",
+              "bafy2bzacebjwhx2lhompocr3atezv25wjs2mtbonyvz4dqyt3nq2jxdjbwnmi",
+              "bafy2bzacedsrtefaai2c27b2mbpf7rg45n7ow7hfr2eqw4m4ybh3m2pklljpi"
+            ],
+            "f3": 4330379,
+            "instance": 812695,
+            "certificate": {
+              "GPBFTInstance": 812695,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw"
+                    },
+                    {
+                      "/": "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be"
+                    },
+                    {
+                      "/": "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so"
+                    },
+                    {
+                      "/": "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330379,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "jD2dPqSvM6rRVZ5hwixhD7auEnneEtU6fepF5iyIIQhB60D1u6Sm8T6HiemIG3o1GeC7BrUBi7TzS8orGnMPyNnj14wn3jBLbIOypkJHV/o8OxrojROFJ4YqERcTvbww"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:45:08.758+00:00",
+            "head": 4330384,
+            "cids": [
+              "bafy2bzacecqrcsvkrkosublhk52sp73t7evmqifqk7jevccxpckr5dqjincjc",
+              "bafy2bzacea66pzhdk7ya5bpn2qoqhfeps543cwdrxdb7g5yvy4ubeewabktkc",
+              "bafy2bzacebosctbdtt7wy5lfpfp45tfhbuoschtka5klxkqm4b4hovypxssm4"
+            ],
+            "f3": 4330379,
+            "instance": 812695,
+            "certificate": {
+              "GPBFTInstance": 812695,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw"
+                    },
+                    {
+                      "/": "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be"
+                    },
+                    {
+                      "/": "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so"
+                    },
+                    {
+                      "/": "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330379,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "jD2dPqSvM6rRVZ5hwixhD7auEnneEtU6fepF5iyIIQhB60D1u6Sm8T6HiemIG3o1GeC7BrUBi7TzS8orGnMPyNnj14wn3jBLbIOypkJHV/o8OxrojROFJ4YqERcTvbww"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330378,
+              "cids": [
+                "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo",
+                "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u",
+                "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg",
+                "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau",
+                "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+              ],
+              "parents": [
+                "bafy2bzacedencb6k3wh5n77gbnadgtmupxv3hrjs5rqwfljwktwmm4bhxl4rq",
+                "bafy2bzacecdzlvkebvet2jutyp4evjqycjwiinpmea6vd36uxb54eayqvfbni",
+                "bafy2bzacedorrggqltmawzbgacz4566baywdecxtc6z7czsiqqciotyzh2xje"
+              ],
+              "parent_state_root": "bafy2bzacebqq5byqs2qkvw6zm3yebcf63qein6rmilqcq2wb6ui65b25llgzw"
+            },
+            "child": {
+              "height": 4330379,
+              "cids": [
+                "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw",
+                "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be",
+                "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so",
+                "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+              ],
+              "parents": [
+                "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo",
+                "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u",
+                "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg",
+                "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau",
+                "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+              ],
+              "parent_state_root": "bafy2bzacear6pdm7c47iu3olkf66bqkqkduaor4tdxjp6q3riiatzprdu7jkm"
+            },
+            "cert": {
+              "GPBFTInstance": 812695,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw"
+                    },
+                    {
+                      "/": "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be"
+                    },
+                    {
+                      "/": "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so"
+                    },
+                    {
+                      "/": "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330379,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "jD2dPqSvM6rRVZ5hwixhD7auEnneEtU6fepF5iyIIQhB60D1u6Sm8T6HiemIG3o1GeC7BrUBi7TzS8orGnMPyNnj14wn3jBLbIOypkJHV/o8OxrojROFJ4YqERcTvbww"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          },
+          "proof": {
+            "height": 4330378,
+            "cids": [
+              "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo",
+              "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u",
+              "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg",
+              "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau",
+              "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+            ],
+            "computed_root": "bafy2bzacear6pdm7c47iu3olkf66bqkqkduaor4tdxjp6q3riiatzprdu7jkm",
+            "child_cids": [
+              "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw",
+              "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be",
+              "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so",
+              "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+            ],
+            "head_height": 4330384,
+            "f3_height": 4330379,
+            "certificate": {
+              "GPBFTInstance": 812695,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaceawiewckk5qpkrxn5ecrsw7tokwrsizkl4qqdpuho67byxaq44xyo"
+                    },
+                    {
+                      "/": "bafy2bzacebz2ihphy4wfcjfunxfxy2klmq4xroledldfu5jrnbjpconepoi4u"
+                    },
+                    {
+                      "/": "bafy2bzacedgyi7maawzfddjwxdxrr2qq7ce4ayx6ffatygaiilmmtpufhsqeg"
+                    },
+                    {
+                      "/": "bafy2bzacedummksablyrqehomv5676ynf5gnon6cj524qbazvj3zhhwuiopau"
+                    },
+                    {
+                      "/": "bafy2bzaceanu6gxt4z2p2bun2dfzcauuqvuwid5s5po6524q2x3zlwdl2iv5q"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330378,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecriilnmdt4pc3njdk52pqeytoj3iqwi4gyatpaxwzvkid77hc5nw"
+                    },
+                    {
+                      "/": "bafy2bzacebxqx2myrqujsirvt5hzwiu6pgm64lv77idfimwa7vxbtlvsnu2be"
+                    },
+                    {
+                      "/": "bafy2bzacecnbxatvsyqzmyjvd22v4igv7nuxg5ecu3tn42lsc4va24vf5u2so"
+                    },
+                    {
+                      "/": "bafy2bzaceafqnv3rp7c3gkidckhdkbf3t4zy36g3yggktiplseaqzxutk757o"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330379,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "jD2dPqSvM6rRVZ5hwixhD7auEnneEtU6fepF5iyIIQhB60D1u6Sm8T6HiemIG3o1GeC7BrUBi7TzS8orGnMPyNnj14wn3jBLbIOypkJHV/o8OxrojROFJ4YqERcTvbww"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "client": "forest",
+      "case": "independent",
+      "height": 4330219,
+      "status": "VERIFIED",
+      "started": "2026-12-14T08:46:17.578+00:00",
+      "import_s": 69.475,
+      "fixed_s": 111.1,
+      "live_s": 251.055,
+      "fixed_proof": {
+        "height": 4330264,
+        "cids": [
+          "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+          "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+          "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+        ],
+        "computed_root": "bafy2bzacebzz2ejrs2qh4cmvtlfaptktbraep2aaypjmlgavdrycx6veypark",
+        "child_cids": [
+          "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq",
+          "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g",
+          "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+        ],
+        "head_height": 4330266,
+        "f3_height": 4330385,
+        "certificate": {
+          "GPBFTInstance": 812701,
+          "ECChain": [
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzacecqrcsvkrkosublhk52sp73t7evmqifqk7jevccxpckr5dqjincjc"
+                },
+                {
+                  "/": "bafy2bzacea66pzhdk7ya5bpn2qoqhfeps543cwdrxdb7g5yvy4ubeewabktkc"
+                },
+                {
+                  "/": "bafy2bzacebosctbdtt7wy5lfpfp45tfhbuoschtka5klxkqm4b4hovypxssm4"
+                }
+              ],
+              "Epoch": 4330384,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              },
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+            },
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzacedmjy45zsows2ptun7h7z45gpuus5jvlg4ihtw7glk6jspigzerlu"
+                },
+                {
+                  "/": "bafy2bzacedidph7v3alqrqk626myz6kyttf2cxlnnqgpn5jtl5om6hc3rwg5i"
+                },
+                {
+                  "/": "bafy2bzacedfnvkhoikum5x44v74g7e2wpbyoya4vechmt33oahn3ys4fdqb4a"
+                },
+                {
+                  "/": "bafy2bzacecq3wma2q5mbncntigyjh76hyr3uhc7hdkjd75htdlg6so7plffho"
+                }
+              ],
+              "Epoch": 4330385,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              },
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+            }
+          ],
+          "SupplementalData": {
+            "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "PowerTable": {
+              "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+            }
+          },
+          "Signers": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "Signature": "hlh8usbqkvczv3p+0j0C8gbwMNGT1zDZRLa5IpM0XAjns+mGcqcmVYIPRSj4BXUFBuhIYfG+R6Rs4kNs+FCu5/YlkqE/6fQ2exKUXnm16hXPMMpRoJapC8OI72HjSUpC"
+        }
+      },
+      "observations": [
+        {
+          "at": "2026-12-14T08:49:27.320+00:00",
+          "elapsed_s": 189.742,
+          "reference": {
+            "time": "2026-12-14T08:49:27.305+00:00",
+            "head": 4330392,
+            "cids": [
+              "bafy2bzacedfnxicbblwhgzag2pdruqatwo3dpirffjbx4qw2dqwamyselki6w",
+              "bafy2bzaceb4taecon7iefxydpembr467qgqupbwqk2kavapixveozw2d23bgm",
+              "bafy2bzacea4g6kjo6qdm6b6iyq4qudeompeusu57vxmr7f3ntfz4f523xg2bg",
+              "bafy2bzacebl22e44wyddpqua3lfn4cr4nu5onymwxzd6i6cunwylhwahts7no"
+            ],
+            "f3": 4330387,
+            "instance": 812703,
+            "certificate": {
+              "GPBFTInstance": 812703,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecbjrnqkya7ql532v3i65rsd2pv6y22cq4xg3pl7ceqmcmuos7gkq"
+                    },
+                    {
+                      "/": "bafy2bzacedyznnc2dwu2vykgnbwjq44unjkbogvxfe3tklpu6phqbb6isxllg"
+                    },
+                    {
+                      "/": "bafy2bzacebv5m6u34zqhr53lamh4gyh6lvaqumn6gps5gutpikgizbfqsn2zk"
+                    },
+                    {
+                      "/": "bafy2bzacebkc47phzg4h5ndz2wloz522qu3ka3es4ww54ihcboauy7ssxecn6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330386,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme"
+                    },
+                    {
+                      "/": "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330387,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "gFpzyU+r0MRXkNNq6ckIqEVu/SmUmeKJT5k5DniMGq5TgZ12uZQXJgCsudOMt0J+EgWsA7FT5cAaA2sbhm4DzZsVTg9FTcUn6UgiT+YHeAmeKzNEPE6sePyDwUQnYjSF"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:49:27.347+00:00",
+            "head": 4330392,
+            "cids": [
+              "bafy2bzacedfnxicbblwhgzag2pdruqatwo3dpirffjbx4qw2dqwamyselki6w",
+              "bafy2bzaceb4taecon7iefxydpembr467qgqupbwqk2kavapixveozw2d23bgm",
+              "bafy2bzacea4g6kjo6qdm6b6iyq4qudeompeusu57vxmr7f3ntfz4f523xg2bg",
+              "bafy2bzacebl22e44wyddpqua3lfn4cr4nu5onymwxzd6i6cunwylhwahts7no"
+            ],
+            "f3": 4330386,
+            "instance": 812702,
+            "certificate": {
+              "GPBFTInstance": 812702,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedmjy45zsows2ptun7h7z45gpuus5jvlg4ihtw7glk6jspigzerlu"
+                    },
+                    {
+                      "/": "bafy2bzacedidph7v3alqrqk626myz6kyttf2cxlnnqgpn5jtl5om6hc3rwg5i"
+                    },
+                    {
+                      "/": "bafy2bzacedfnvkhoikum5x44v74g7e2wpbyoya4vechmt33oahn3ys4fdqb4a"
+                    },
+                    {
+                      "/": "bafy2bzacecq3wma2q5mbncntigyjh76hyr3uhc7hdkjd75htdlg6so7plffho"
+                    }
+                  ],
+                  "Epoch": 4330385,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecbjrnqkya7ql532v3i65rsd2pv6y22cq4xg3pl7ceqmcmuos7gkq"
+                    },
+                    {
+                      "/": "bafy2bzacedyznnc2dwu2vykgnbwjq44unjkbogvxfe3tklpu6phqbb6isxllg"
+                    },
+                    {
+                      "/": "bafy2bzacebv5m6u34zqhr53lamh4gyh6lvaqumn6gps5gutpikgizbfqsn2zk"
+                    },
+                    {
+                      "/": "bafy2bzacebkc47phzg4h5ndz2wloz522qu3ka3es4ww54ihcboauy7ssxecn6"
+                    }
+                  ],
+                  "Epoch": 4330386,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "ieam98qJSvQzszGKLVpFSP/JRB5Me/JruSmB1gkwkp6YhYaHC9VNr71g5b/gs+TQAfPcKazdO3fdKSN0s4jFPXPgLsDPMmV4KNCOYUyzDCVdI/6Ehv9/8OKSriUVXsRH"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330385,
+              "cids": [
+                "bafy2bzacedmjy45zsows2ptun7h7z45gpuus5jvlg4ihtw7glk6jspigzerlu",
+                "bafy2bzacedidph7v3alqrqk626myz6kyttf2cxlnnqgpn5jtl5om6hc3rwg5i",
+                "bafy2bzacedfnvkhoikum5x44v74g7e2wpbyoya4vechmt33oahn3ys4fdqb4a",
+                "bafy2bzacecq3wma2q5mbncntigyjh76hyr3uhc7hdkjd75htdlg6so7plffho"
+              ],
+              "parents": [
+                "bafy2bzacecqrcsvkrkosublhk52sp73t7evmqifqk7jevccxpckr5dqjincjc",
+                "bafy2bzacea66pzhdk7ya5bpn2qoqhfeps543cwdrxdb7g5yvy4ubeewabktkc",
+                "bafy2bzacebosctbdtt7wy5lfpfp45tfhbuoschtka5klxkqm4b4hovypxssm4"
+              ],
+              "parent_state_root": "bafy2bzacebnyxph2tq2jzvtnbsl23tripewwduzj6ssx7k4vzdrdppwa7rhsk"
+            },
+            "child": {
+              "height": 4330386,
+              "cids": [
+                "bafy2bzacecbjrnqkya7ql532v3i65rsd2pv6y22cq4xg3pl7ceqmcmuos7gkq",
+                "bafy2bzacedyznnc2dwu2vykgnbwjq44unjkbogvxfe3tklpu6phqbb6isxllg",
+                "bafy2bzacebv5m6u34zqhr53lamh4gyh6lvaqumn6gps5gutpikgizbfqsn2zk",
+                "bafy2bzacebkc47phzg4h5ndz2wloz522qu3ka3es4ww54ihcboauy7ssxecn6"
+              ],
+              "parents": [
+                "bafy2bzacedmjy45zsows2ptun7h7z45gpuus5jvlg4ihtw7glk6jspigzerlu",
+                "bafy2bzacedidph7v3alqrqk626myz6kyttf2cxlnnqgpn5jtl5om6hc3rwg5i",
+                "bafy2bzacedfnvkhoikum5x44v74g7e2wpbyoya4vechmt33oahn3ys4fdqb4a",
+                "bafy2bzacecq3wma2q5mbncntigyjh76hyr3uhc7hdkjd75htdlg6so7plffho"
+              ],
+              "parent_state_root": "bafy2bzaceapb2wbynzhb2gkpxenumiqjcfi65bum5hyqjlgmf4mfk6zkykddm"
+            },
+            "cert": {
+              "GPBFTInstance": 812702,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedmjy45zsows2ptun7h7z45gpuus5jvlg4ihtw7glk6jspigzerlu"
+                    },
+                    {
+                      "/": "bafy2bzacedidph7v3alqrqk626myz6kyttf2cxlnnqgpn5jtl5om6hc3rwg5i"
+                    },
+                    {
+                      "/": "bafy2bzacedfnvkhoikum5x44v74g7e2wpbyoya4vechmt33oahn3ys4fdqb4a"
+                    },
+                    {
+                      "/": "bafy2bzacecq3wma2q5mbncntigyjh76hyr3uhc7hdkjd75htdlg6so7plffho"
+                    }
+                  ],
+                  "Epoch": 4330385,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecbjrnqkya7ql532v3i65rsd2pv6y22cq4xg3pl7ceqmcmuos7gkq"
+                    },
+                    {
+                      "/": "bafy2bzacedyznnc2dwu2vykgnbwjq44unjkbogvxfe3tklpu6phqbb6isxllg"
+                    },
+                    {
+                      "/": "bafy2bzacebv5m6u34zqhr53lamh4gyh6lvaqumn6gps5gutpikgizbfqsn2zk"
+                    },
+                    {
+                      "/": "bafy2bzacebkc47phzg4h5ndz2wloz522qu3ka3es4ww54ihcboauy7ssxecn6"
+                    }
+                  ],
+                  "Epoch": 4330386,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "ieam98qJSvQzszGKLVpFSP/JRB5Me/JruSmB1gkwkp6YhYaHC9VNr71g5b/gs+TQAfPcKazdO3fdKSN0s4jFPXPgLsDPMmV4KNCOYUyzDCVdI/6Ehv9/8OKSriUVXsRH"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:49:57.487+00:00",
+          "elapsed_s": 219.91,
+          "reference": {
+            "time": "2026-12-14T08:49:57.471+00:00",
+            "head": 4330393,
+            "cids": [
+              "bafy2bzaceaq57jxe4nesdmkd2aivw4ioudy23jtz5pjkcye6nky3gsg6vok52"
+            ],
+            "f3": 4330388,
+            "instance": 812704,
+            "certificate": {
+              "GPBFTInstance": 812704,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme"
+                    },
+                    {
+                      "/": "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330387,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lMALObhVyjQ969FauPi9KaJOr302nrLBGUVE74tKUJW3YMr/N6gIb9wVePdaC9kVAv+z7vb3QnmgE3PBDvDKfaj9IzM4sTCRj7vSkUN6+HyZwjCoOOb3PqJBrAnhdElD"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:49:57.525+00:00",
+            "head": 4330393,
+            "cids": [
+              "bafy2bzaceaq57jxe4nesdmkd2aivw4ioudy23jtz5pjkcye6nky3gsg6vok52"
+            ],
+            "f3": 4330388,
+            "instance": 812704,
+            "certificate": {
+              "GPBFTInstance": 812704,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme"
+                    },
+                    {
+                      "/": "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+                    }
+                  ],
+                  "Epoch": 4330387,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lMALObhVyjQ969FauPi9KaJOr302nrLBGUVE74tKUJW3YMr/N6gIb9wVePdaC9kVAv+z7vb3QnmgE3PBDvDKfaj9IzM4sTCRj7vSkUN6+HyZwjCoOOb3PqJBrAnhdElD"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330387,
+              "cids": [
+                "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme",
+                "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+              ],
+              "parents": [
+                "bafy2bzacecbjrnqkya7ql532v3i65rsd2pv6y22cq4xg3pl7ceqmcmuos7gkq",
+                "bafy2bzacedyznnc2dwu2vykgnbwjq44unjkbogvxfe3tklpu6phqbb6isxllg",
+                "bafy2bzacebv5m6u34zqhr53lamh4gyh6lvaqumn6gps5gutpikgizbfqsn2zk",
+                "bafy2bzacebkc47phzg4h5ndz2wloz522qu3ka3es4ww54ihcboauy7ssxecn6"
+              ],
+              "parent_state_root": "bafy2bzacecwgq75htgdax52grnvmls3hjqlnjpoa2nq3aywgegk2xzraa3qqi"
+            },
+            "child": {
+              "height": 4330388,
+              "cids": [
+                "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s",
+                "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6",
+                "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+              ],
+              "parents": [
+                "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme",
+                "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+              ],
+              "parent_state_root": "bafy2bzacea3nqtjjiz6uls66qdh7ej7v7vqq77swgaqigxgummncwqgvn4fr4"
+            },
+            "cert": {
+              "GPBFTInstance": 812704,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme"
+                    },
+                    {
+                      "/": "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+                    }
+                  ],
+                  "Epoch": 4330387,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lMALObhVyjQ969FauPi9KaJOr302nrLBGUVE74tKUJW3YMr/N6gIb9wVePdaC9kVAv+z7vb3QnmgE3PBDvDKfaj9IzM4sTCRj7vSkUN6+HyZwjCoOOb3PqJBrAnhdElD"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T08:50:27.400+00:00",
+          "elapsed_s": 249.823,
+          "reference": {
+            "time": "2026-12-14T08:50:27.382+00:00",
+            "head": 4330393,
+            "cids": [
+              "bafy2bzaceaq57jxe4nesdmkd2aivw4ioudy23jtz5pjkcye6nky3gsg6vok52"
+            ],
+            "f3": 4330389,
+            "instance": 812705,
+            "certificate": {
+              "GPBFTInstance": 812705,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c"
+                    },
+                    {
+                      "/": "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330389,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "oQiluadeJ7Kgbskp2aV/vzpoSjQzOnajd3g+3QSmN+BhMgmn6CWPyeqfEgjdURc/ET2G1jzGJxk49stFF6LPhzx5c1z2cLEj+oKp28LtgnFGuMLwMdDRz0SsshrCNSt3"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T08:50:27.435+00:00",
+            "head": 4330394,
+            "cids": [
+              "bafy2bzaceb5ypgmhp4gpyeyt2d3q7l4ibqhtxviodvhbcb62sof34iic2mwgk",
+              "bafy2bzacedualwsqy2cspra4uirq2pcrq4b4umdh7wb3bvgzpyl34n2wkl5bq",
+              "bafy2bzacedxaidb2ishddruddymcvtns65kvfhwzn46sgbovdywk6okotwxji"
+            ],
+            "f3": 4330389,
+            "instance": 812705,
+            "certificate": {
+              "GPBFTInstance": 812705,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c"
+                    },
+                    {
+                      "/": "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+                    }
+                  ],
+                  "Epoch": 4330389,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "mb0LfhnstFIVOATDzLeXjlSvVNXcfEfqezS3QETNWfgazurKC0LN0rb5QJOUBufvGZ+FF9QJbCLhH6ao0036WNBEe9/il5rhjF9FC2NtFrKTOPfslktT6M3sOHPkNsTz"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330388,
+              "cids": [
+                "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s",
+                "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6",
+                "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+              ],
+              "parents": [
+                "bafy2bzacecjohhznwrpybyp22h4fppockhuptj4ubxvokkw5rabdul4y7bbme",
+                "bafy2bzaceazcszqfq3zastdnn5rzthfb3rhn4jvnwxvorjj3hentzgetlzl6w"
+              ],
+              "parent_state_root": "bafy2bzacea3nqtjjiz6uls66qdh7ej7v7vqq77swgaqigxgummncwqgvn4fr4"
+            },
+            "child": {
+              "height": 4330389,
+              "cids": [
+                "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c",
+                "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+              ],
+              "parents": [
+                "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s",
+                "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6",
+                "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+              ],
+              "parent_state_root": "bafy2bzaceamwftpdeljjsdg4obvozrznikzk24qin3a2tn6pqg7el6qjoaj36"
+            },
+            "cert": {
+              "GPBFTInstance": 812705,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c"
+                    },
+                    {
+                      "/": "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+                    }
+                  ],
+                  "Epoch": 4330389,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "mb0LfhnstFIVOATDzLeXjlSvVNXcfEfqezS3QETNWfgazurKC0LN0rb5QJOUBufvGZ+FF9QJbCLhH6ao0036WNBEe9/il5rhjF9FC2NtFrKTOPfslktT6M3sOHPkNsTz"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          },
+          "proof": {
+            "height": 4330388,
+            "cids": [
+              "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s",
+              "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6",
+              "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+            ],
+            "computed_root": "bafy2bzaceamwftpdeljjsdg4obvozrznikzk24qin3a2tn6pqg7el6qjoaj36",
+            "child_cids": [
+              "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c",
+              "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+            ],
+            "head_height": 4330394,
+            "f3_height": 4330389,
+            "certificate": {
+              "GPBFTInstance": 812705,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedwzd5c3obdvk27uajav6cglsynzl5xwt2gswnjf6y4fmdsirdp7s"
+                    },
+                    {
+                      "/": "bafy2bzacecsuexhixp64initjjjs2opvdor3tfrxvdfdrjosoxgf6ooa7yzq6"
+                    },
+                    {
+                      "/": "bafy2bzaceaidvesqkvuxuue4jdefdiv3uxa56pc5nhxomlvqfm3euqhxkzsdq"
+                    }
+                  ],
+                  "Epoch": 4330388,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacebc5iuvo7rrbmnp2v3dqyha4zbspggvlze2oxychbzakjq7owmn3c"
+                    },
+                    {
+                      "/": "bafy2bzacea2bgtvgryvaulj2vxcjugpzymbmis4ldpkl4oomufjpprkm2uchu"
+                    }
+                  ],
+                  "Epoch": 4330389,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                3
+              ],
+              "Signature": "mb0LfhnstFIVOATDzLeXjlSvVNXcfEfqezS3QETNWfgazurKC0LN0rb5QJOUBufvGZ+FF9QJbCLhH6ao0036WNBEe9/il5rhjF9FC2NtFrKTOPfslktT6M3sOHPkNsTz"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "client": "forest",
+      "case": "mirror",
+      "height": 4327200,
+      "status": "VERIFIED",
+      "started": "2026-12-14T08:51:33.825+00:00",
+      "import_s": 62.731,
+      "fixed_s": 1699.084,
+      "live_s": 1864.321,
+      "fixed_proof": {
+        "height": 4330264,
+        "cids": [
+          "bafy2bzacec7znikdyreymgzg4bjpago7wdvxdfwedvrrzta3oxelodcqp4v64",
+          "bafy2bzacea4e6xhwyitufymxobfyy6lb2dhvweb62pdyeh7yc7c3vjborjjtm",
+          "bafy2bzacedk7r4hnjerxrlhww33ceg2he4fp3lrz7uxswpn53xh46ebvccoj6"
+        ],
+        "computed_root": "bafy2bzacebzz2ejrs2qh4cmvtlfaptktbraep2aaypjmlgavdrycx6veypark",
+        "child_cids": [
+          "bafy2bzaceaqye5ntpw2zkcnz4ocy3jex6itc37s5lb6j2g4wevudfqz3p6epq",
+          "bafy2bzacecdbtg6wdcn4ttf73j4bfwumf4jwtdd4qyr4z4usnn2n62h4p7n5g",
+          "bafy2bzacea6r77tdzcst5ovqp7jgfu3qhgbnb3ssni5zc3guexs7ial2mw364"
+        ],
+        "head_height": 4330273,
+        "f3_height": 4330448,
+        "certificate": {
+          "GPBFTInstance": 812764,
+          "ECChain": [
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzacecdsk4dp3meayjltiwl5emrsfunlpiat3lkgww6godnp4475kccay"
+                },
+                {
+                  "/": "bafy2bzacea6s7cckaoueylsqjib7kohwiwoeooxxzvnigr5gr5htkxd3tyvos"
+                },
+                {
+                  "/": "bafy2bzaceb6kd2u5xismqv2vpulutznwq6imu7cjxic5scaaua5exvqnkh5uk"
+                },
+                {
+                  "/": "bafy2bzaceaowcxqdhknh2d5gujwgyqmensydrsdfepd5inerkpvgrk6lbfdfi"
+                }
+              ],
+              "Epoch": 4330447,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              },
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+            },
+            {
+              "Key": [
+                {
+                  "/": "bafy2bzaceat6uj7kvfeudagoemwi7sr7sbwdr3j5yf6rcgdak3ymn7xjpuzou"
+                }
+              ],
+              "Epoch": 4330448,
+              "PowerTable": {
+                "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+              },
+              "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+            }
+          ],
+          "SupplementalData": {
+            "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+            "PowerTable": {
+              "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+            }
+          },
+          "Signers": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "Signature": "j9iG1Don3GMsUl2NX004y0xEA4lQuPUgUMqhuEjoSHz/GIkznuQwCKAj7OLTmsESBzzzBEJlICrCUF7psZ+7SWxbr5dGYW0z917EhnJgCrwwWucfaHpl9/uDIHxbxBNB"
+        }
+      },
+      "observations": [
+        {
+          "at": "2026-12-14T09:21:37.187+00:00",
+          "elapsed_s": 1803.361,
+          "reference": {
+            "time": "2026-12-14T09:21:37.174+00:00",
+            "head": 4330456,
+            "cids": [
+              "bafy2bzacear3xix3jjxhkgmccw5d5wqajul435tm4edhmjnxlekmta5vpvxb2",
+              "bafy2bzaceabcvyqttswv3k335g7wztxwlfmi4wozafq3rnl4iq3dexfkjuid6",
+              "bafy2bzaceajhp6vm2n6eorxhymyp3b7wlmgvmbkxkanbt45yfiqr6p34kj6y6"
+            ],
+            "f3": 4330452,
+            "instance": 812768,
+            "certificate": {
+              "GPBFTInstance": 812768,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg"
+                    },
+                    {
+                      "/": "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg"
+                    },
+                    {
+                      "/": "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg"
+                    },
+                    {
+                      "/": "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg"
+                    },
+                    {
+                      "/": "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330451,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lkEmArCruiuBM0zEu2VImv8prh28O7RWOextc0fY/NptXWEZSzeR7s2K4IY4D1bABG3hWSOsDJspIBV8Per+zjpUFRhz9C/y0hYX1mKmp/JWKoDCiN6xIVk4dsxk/qET"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T09:21:37.213+00:00",
+            "head": 4330457,
+            "cids": [
+              "bafy2bzaceacq4nh3c2hq2wowsctrq62wms6gfplnmclhat54lsmfyl4m7op3u",
+              "bafy2bzaceamqycakyk7jup5p6tmqjhednbnuehyck6fchjoo3gh2agh6ze6ec",
+              "bafy2bzacebktbnkuitefk3bgj5rd3iuqzcrt24fh7mpij7z4stmzofe4abuhe",
+              "bafy2bzacecew7dhl7alhjkjgkzjboqvqdg2dayoosrjgnbuhtzii5rk2psbwa"
+            ],
+            "f3": 4330452,
+            "instance": 812768,
+            "certificate": {
+              "GPBFTInstance": 812768,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg"
+                    },
+                    {
+                      "/": "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg"
+                    },
+                    {
+                      "/": "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg"
+                    },
+                    {
+                      "/": "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg"
+                    },
+                    {
+                      "/": "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+                    }
+                  ],
+                  "Epoch": 4330451,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lkEmArCruiuBM0zEu2VImv8prh28O7RWOextc0fY/NptXWEZSzeR7s2K4IY4D1bABG3hWSOsDJspIBV8Per+zjpUFRhz9C/y0hYX1mKmp/JWKoDCiN6xIVk4dsxk/qET"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330451,
+              "cids": [
+                "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg",
+                "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg",
+                "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg",
+                "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg",
+                "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+              ],
+              "parents": [
+                "bafy2bzaceb6zwxy2cnymieaqq2b6skxnaqpyrw3xivn3amoz25zrfabqub2aq",
+                "bafy2bzaceccnvcxqooos3k6tkvyuxleyj6z4ei7btisq3px3r25iootajt47s"
+              ],
+              "parent_state_root": "bafy2bzacecnplphyrestwxl4oucjmqzxtnd57i6feyj3qdg44dvxm4unafk2c"
+            },
+            "child": {
+              "height": 4330452,
+              "cids": [
+                "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani",
+                "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+              ],
+              "parents": [
+                "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg",
+                "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg",
+                "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg",
+                "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg",
+                "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+              ],
+              "parent_state_root": "bafy2bzacecfjctbhhhffiprbvseljphtpc6avrffjvonxqhahrgw2oz4zggbm"
+            },
+            "cert": {
+              "GPBFTInstance": 812768,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg"
+                    },
+                    {
+                      "/": "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg"
+                    },
+                    {
+                      "/": "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg"
+                    },
+                    {
+                      "/": "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg"
+                    },
+                    {
+                      "/": "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+                    }
+                  ],
+                  "Epoch": 4330451,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "lkEmArCruiuBM0zEu2VImv8prh28O7RWOextc0fY/NptXWEZSzeR7s2K4IY4D1bABG3hWSOsDJspIBV8Per+zjpUFRhz9C/y0hYX1mKmp/JWKoDCiN6xIVk4dsxk/qET"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T09:22:07.723+00:00",
+          "elapsed_s": 1833.898,
+          "reference": {
+            "time": "2026-12-14T09:22:07.711+00:00",
+            "head": 4330458,
+            "cids": [
+              "bafy2bzaceba5scjlixzqvibtrda6ktgouaemsv32xe7u5vtni6bfzjvbdsrku",
+              "bafy2bzaceb56fxeh5fq3aw4ffvfj3wkg72kwto2v3bdlky2kqdk2jtkfu4ugu",
+              "bafy2bzacebh2eibkncwqocgya3afzxxlbm4ccsdi3bukah24rflenlex2qone"
+            ],
+            "f3": 4330453,
+            "instance": 812769,
+            "certificate": {
+              "GPBFTInstance": 812769,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kz8OxFpmKZ87sTrDINowUjPajd3VBAZTk2gjY3f7HrF35UusSBNItqKKpDy5i7KbADdNxtgbSR38ocRMuRRZkFz4Ya2r9eVDkg6+61SGF5uihyEl4W4ABcVkUUu7PzYZ"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T09:22:07.750+00:00",
+            "head": 4330458,
+            "cids": [
+              "bafy2bzaceba5scjlixzqvibtrda6ktgouaemsv32xe7u5vtni6bfzjvbdsrku",
+              "bafy2bzaceb56fxeh5fq3aw4ffvfj3wkg72kwto2v3bdlky2kqdk2jtkfu4ugu",
+              "bafy2bzacebh2eibkncwqocgya3afzxxlbm4ccsdi3bukah24rflenlex2qone"
+            ],
+            "f3": 4330453,
+            "instance": 812769,
+            "certificate": {
+              "GPBFTInstance": 812769,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kz8OxFpmKZ87sTrDINowUjPajd3VBAZTk2gjY3f7HrF35UusSBNItqKKpDy5i7KbADdNxtgbSR38ocRMuRRZkFz4Ya2r9eVDkg6+61SGF5uihyEl4W4ABcVkUUu7PzYZ"
+            }
+          },
+          "lag": 0,
+          "anchor": {
+            "parent": {
+              "height": 4330452,
+              "cids": [
+                "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani",
+                "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+              ],
+              "parents": [
+                "bafy2bzacedpmdvilvss7im6rbalcdgwmurdogoevm6vlbk5jtgaojf2n5ghlg",
+                "bafy2bzaceadlxjaqqzfdhwxmj5v5p7w23vjdj2ryvdg2kvwqnzfy556zlj3kg",
+                "bafy2bzaceavz4t2he67u5yqmyo5kej5w6hnjrvnlu7omcjjvnp5jouyy4uerg",
+                "bafy2bzaceatsc26h6qytfopejjguaeeq7x5kebap7xwms3opb7xye7lztvqjg",
+                "bafy2bzacebr4y7uqopmtn75lnzakgox7pbdjtcyd3lp2vyrjednldrjixeguy"
+              ],
+              "parent_state_root": "bafy2bzacecfjctbhhhffiprbvseljphtpc6avrffjvonxqhahrgw2oz4zggbm"
+            },
+            "child": {
+              "height": 4330453,
+              "cids": [
+                "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24",
+                "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u",
+                "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii",
+                "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+              ],
+              "parents": [
+                "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani",
+                "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+              ],
+              "parent_state_root": "bafy2bzacedrmdiabxhwvd7f6oezluqvufiqc6gzi4m3do6bpw74aaflbplnnu"
+            },
+            "cert": {
+              "GPBFTInstance": 812769,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani"
+                    },
+                    {
+                      "/": "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+                    }
+                  ],
+                  "Epoch": 4330452,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "kz8OxFpmKZ87sTrDINowUjPajd3VBAZTk2gjY3f7HrF35UusSBNItqKKpDy5i7KbADdNxtgbSR38ocRMuRRZkFz4Ya2r9eVDkg6+61SGF5uihyEl4W4ABcVkUUu7PzYZ"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          }
+        },
+        {
+          "at": "2026-12-14T09:22:36.892+00:00",
+          "elapsed_s": 1863.066,
+          "reference": {
+            "time": "2026-12-14T09:22:36.879+00:00",
+            "head": 4330458,
+            "cids": [
+              "bafy2bzaceba5scjlixzqvibtrda6ktgouaemsv32xe7u5vtni6bfzjvbdsrku",
+              "bafy2bzaceb56fxeh5fq3aw4ffvfj3wkg72kwto2v3bdlky2kqdk2jtkfu4ugu",
+              "bafy2bzacebh2eibkncwqocgya3afzxxlbm4ccsdi3bukah24rflenlex2qone"
+            ],
+            "f3": 4330454,
+            "instance": 812770,
+            "certificate": {
+              "GPBFTInstance": 812770,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q"
+                    },
+                    {
+                      "/": "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea"
+                    },
+                    {
+                      "/": "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+                    }
+                  ],
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                  "Epoch": 4330454,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  }
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "rScuhJAblopPtYaE8+4Wgrl8e7encILHgqZGRLimVBMgzN1Yd0Mk7J0NSdS9247YDojgXLfzeMNgqfxneUrCGO5LXS8FitAAo7+G1e+U9lF5CZEU0S6l5981CEItSHoV"
+            }
+          },
+          "local": {
+            "time": "2026-12-14T09:22:36.918+00:00",
+            "head": 4330459,
+            "cids": [
+              "bafy2bzaceatvdfr2xxuqgjgqcyakfsdxr3fi7jaz2pjetz463377iu3r2x6sa",
+              "bafy2bzaceavsddigiu7kyzabkvmlu55m6jy3jhxhzcj7z3oonsiudrx6fbhba",
+              "bafy2bzacec5vhj456lq2x567qap5s7mzjgmbtopu6qzq67cqnryen5mld43ww",
+              "bafy2bzaceci5dd2f26krfg7s3vpurpqfzsrnk4m24yfrzxdmhwosway3bltk2"
+            ],
+            "f3": 4330454,
+            "instance": 812770,
+            "certificate": {
+              "GPBFTInstance": 812770,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q"
+                    },
+                    {
+                      "/": "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea"
+                    },
+                    {
+                      "/": "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+                    }
+                  ],
+                  "Epoch": 4330454,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "rScuhJAblopPtYaE8+4Wgrl8e7encILHgqZGRLimVBMgzN1Yd0Mk7J0NSdS9247YDojgXLfzeMNgqfxneUrCGO5LXS8FitAAo7+G1e+U9lF5CZEU0S6l5981CEItSHoV"
+            }
+          },
+          "lag": -1,
+          "anchor": {
+            "parent": {
+              "height": 4330453,
+              "cids": [
+                "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24",
+                "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u",
+                "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii",
+                "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+              ],
+              "parents": [
+                "bafy2bzacedyyd52khojf6cfhyedyuv465baelxszq4pvgzxh7d7f5ttlt7ani",
+                "bafy2bzaceaxyc2cf4yyft2zthrsxiwofj24eiwq6hdhr4gudoqp7uiuliq5a6"
+              ],
+              "parent_state_root": "bafy2bzacedrmdiabxhwvd7f6oezluqvufiqc6gzi4m3do6bpw74aaflbplnnu"
+            },
+            "child": {
+              "height": 4330454,
+              "cids": [
+                "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q",
+                "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea",
+                "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+              ],
+              "parents": [
+                "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24",
+                "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u",
+                "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii",
+                "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+              ],
+              "parent_state_root": "bafy2bzaced6dfr7fks74ihpcltre2jouvoelbzm6iudfgzeea4fjkjpqrausw"
+            },
+            "cert": {
+              "GPBFTInstance": 812770,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q"
+                    },
+                    {
+                      "/": "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea"
+                    },
+                    {
+                      "/": "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+                    }
+                  ],
+                  "Epoch": 4330454,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "rScuhJAblopPtYaE8+4Wgrl8e7encILHgqZGRLimVBMgzN1Yd0Mk7J0NSdS9247YDojgXLfzeMNgqfxneUrCGO5LXS8FitAAo7+G1e+U9lF5CZEU0S6l5981CEItSHoV"
+            },
+            "genesis": "bafy2bzacecyaggy24wol5ruvs6qm73gjibs2l2iyhcqmvi7r7a4ph7zx3yqd4"
+          },
+          "proof": {
+            "height": 4330453,
+            "cids": [
+              "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24",
+              "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u",
+              "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii",
+              "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+            ],
+            "computed_root": "bafy2bzaced6dfr7fks74ihpcltre2jouvoelbzm6iudfgzeea4fjkjpqrausw",
+            "child_cids": [
+              "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q",
+              "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea",
+              "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+            ],
+            "head_height": 4330459,
+            "f3_height": 4330454,
+            "certificate": {
+              "GPBFTInstance": 812770,
+              "ECChain": [
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzacec23p2flq52gipvzub4kzxyockjwljkkcxmjbbjm2esg4oppsgt24"
+                    },
+                    {
+                      "/": "bafy2bzacebuzmrlwvfsaojn5auwl3arvkqdymau4kexiu5zvj6ya6p3hpc45u"
+                    },
+                    {
+                      "/": "bafy2bzacecdwbvylcrf73rxzginavpfzd3dzc46lflv5rx27pvvilpsludhii"
+                    },
+                    {
+                      "/": "bafy2bzaceadc3mafiieto2f4nxwmlgo43wevepwlwu6dybquigxaeyw5st2te"
+                    }
+                  ],
+                  "Epoch": 4330453,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                },
+                {
+                  "Key": [
+                    {
+                      "/": "bafy2bzaced7m2okcbyfirf73w5pzhql6hqpshrl2moe7hc53rhnikrauaxd5q"
+                    },
+                    {
+                      "/": "bafy2bzacebj54pnhik5wpsy5ki7dr3dqohagbvpkpzpmr2xzf3u7zc5jrzuea"
+                    },
+                    {
+                      "/": "bafy2bzaceawiihbx2vyy7fzxkg222esc5zgnm4gr7doolpvl2oyogqu5auxeg"
+                    }
+                  ],
+                  "Epoch": 4330454,
+                  "PowerTable": {
+                    "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                  },
+                  "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+                }
+              ],
+              "SupplementalData": {
+                "Commitments": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                "PowerTable": {
+                  "/": "bafy2bzacebyhshdiig42gkfx2hj2y2hd6i3mf2audbzky733nzffnzs7rlpnq"
+                }
+              },
+              "Signers": [
+                0,
+                2,
+                1,
+                1
+              ],
+              "Signature": "rScuhJAblopPtYaE8+4Wgrl8e7encILHgqZGRLimVBMgzN1Yd0Mk7J0NSdS9247YDojgXLfzeMNgqfxneUrCGO5LXS8FitAAo7+G1e+U9lF5CZEU0S6l5981CEItSHoV"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
