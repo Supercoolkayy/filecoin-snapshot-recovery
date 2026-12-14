@@ -1,0 +1,10 @@
+--- a/snapshot.py
++++ b/snapshot.py
+@@ -36,6 +36,7 @@
+ def open_url(request, timeout=20):
+     # No automatic proxies for local RPC and no cross-origin redirects.
+     client = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
++    client.addheaders = [("User-Agent", "Filecoin-Recovery-Test/1.0")]
+     return client.open(request, timeout=timeout)
+ 
+ 

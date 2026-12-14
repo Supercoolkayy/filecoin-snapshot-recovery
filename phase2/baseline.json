@@ -1,0 +1,36 @@
+{
+  "evidence_sha256": "1c752101e103f55e176e333dfac4e9ae96c892470a3eaff0e974eddc608c711d",
+  "input_zip_sha256": "8e4477b6af8d1ffc36167679445ed6d0bde247f87982ac75e6bfbed8d96b8de4",
+  "original": {
+    "benchmark.py": "5f5c184bdf5c6e632e0aecb60aaf37dd71fcedcc6d7fdd5755ead8c5e36f1057",
+    "chain.py": "173853ca2ded8b826118fbfe24e673b5efd4384c57deca2c6850c6c180617d6d",
+    "clients.py": "4b8ba4e31b06ebe4bc08d89c40a5cff7894e0bc5c78120e89d07dac6071905bc",
+    "snapshot.py": "b850fee374836111d7116408d02c7ddb7f0f7902e5fcdc982486c4c4a1a54139"
+  },
+  "executed": {
+    "benchmark.py": "5f5c184bdf5c6e632e0aecb60aaf37dd71fcedcc6d7fdd5755ead8c5e36f1057",
+    "chain.py": "173853ca2ded8b826118fbfe24e673b5efd4384c57deca2c6850c6c180617d6d",
+    "clients.py": "4b8ba4e31b06ebe4bc08d89c40a5cff7894e0bc5c78120e89d07dac6071905bc",
+    "snapshot.py": "744b861a858eb5c3bbd344c1f8629d98e2ce5b1ce08c9d1b15aee9f0f8a7a7ca"
+  },
+  "binaries": {
+    "lotus": {
+      "sha256": "39c8ecb8644af78055a5cc45f0048164710a8c9a217078b2af33dcc992fd137a",
+      "version": "lotus version 1.39.2+calibnet+git.85b3bf7e7"
+    },
+    "forest": {
+      "sha256": "8bf561ca036e2d409f977c6ddb9798d729687a196a27e2da864a5033d59b8cda",
+      "version": "forest-filecoin 0.40.0+git.693c339"
+    }
+  },
+  "head_deficits": [
+    59,
+    51,
+    105,
+    171
+  ],
+  "fixed_checkpoint_seconds_saved": {
+    "lotus": 1739.475,
+    "forest": 1663.321
+  }
+}
