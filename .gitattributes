@@ -1,0 +1,4 @@
+* text=auto eol=lf
+phase2/** -text
+calibration/** -text
+*.sig binary
